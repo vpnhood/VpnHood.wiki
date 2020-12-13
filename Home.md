@@ -1,1 +1,1 @@
-Welcome To the VpnHood wiki!
+Welcome to the VpnHood wiki!
