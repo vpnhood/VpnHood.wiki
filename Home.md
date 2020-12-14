@@ -1,4 +1,4 @@
 Welcome to the VpnHood wiki!
 
-[How Does VpnHood work?](How_does_it_work.md)
+[How does VpnHood work?](How-does-VpnHood-work!)
 
