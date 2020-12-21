@@ -5,5 +5,5 @@ Welcome to the VpnHood wiki!
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 
 # How to
-* [Run VpnHood Server on Windows?](How-to-run-VpnHood-Server-on-Windows!)
+* [Run VpnHood Server on Windows](How-to-run-VpnHood-Server-on-Windows!)
 
