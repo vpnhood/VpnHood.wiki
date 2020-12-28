@@ -1,5 +1,5 @@
 VpnHood is a portable VPN client & server and highly customizable through NuGet packages on [NuGet Gallery](https://www.nuget.org/packages?q=vpnhood).
-Here is NuGet packages that you may need. Other packages are used internally and you don't need them.
+<br/>
 
 ## Client
 ### VpnHood.Client  
