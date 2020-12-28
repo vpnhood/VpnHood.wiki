@@ -1,15 +1,19 @@
-You can establish a VphHood client connection with a few line of code;
+You can establish a VphHood client connection with a few line of code.
+For more information check [samples](https://github.com/vpnhood/VpnHood/tree/main/Samples).
 
-First install following Nugets. 
+Please note it is a simplest VpnHood client connection. If you are going to build a VPN application you can use or other nuget packages. for more information Check [Vpnhood Nuget Packages](Vpnhood Nuget Packages).
 
-`
-Install-Package VpnHood.Client
-Install-Package VpnHood.Client.Device.WinDivert
-`
+First install following Nuget packages. 
+
+```
+PM> Install-Package VpnHood.Client
+PM> Install-Package VpnHood.Client.Device.WinDivert
+```
 
 Here is all enough to establish a VPN connection.
-`
-static void Main()
+
+```c#
+        static void Main()
         {
             Console.WriteLine("Hello VpnClient!");
 
@@ -17,7 +21,7 @@ static void Main()
             var clientId = Guid.Parse("7BD6C156-EEA3-43D5-90AF-B118FE47ED0A");
 
             // accessKey must obtain from the server
-            string accessKey = "access-key";
+            var accessKey = "Your access code";
             var token = Token.FromAccessKey(accessKey);
 
             var packetCapture = new WinDivertPacketCapture();
@@ -28,4 +32,4 @@ static void Main()
             while (vpnHoodClient.State == ClientState.Disposed)
                 Thread.Sleep(1000);
         }
-`
+```
