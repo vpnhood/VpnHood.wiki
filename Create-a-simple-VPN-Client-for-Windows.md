@@ -3,7 +3,7 @@ For more information check [samples](https://github.com/vpnhood/VpnHood/tree/mai
 
 Please note it is a simplest VpnHood client connection. If you are going to build a VPN application you can use or other nuget packages. for more information Check [VpnHood NuGet Packages](VpnHood-NuGet-Packages).
 
-First install following Nuget packages. 
+First install the following NuGet packages. 
 
 ```
 PM> Install-Package VpnHood.Client
