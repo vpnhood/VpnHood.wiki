@@ -7,3 +7,8 @@ Welcome to the VpnHood wiki!
 # How to
 * [Run VpnHood Server on Windows](How-to-run-VpnHood-Server-on-Windows!)
 
+# Developing
+* [Create a simple VpnHood Client for Window](Create-a-simple-VpnHood-Client-for-Windows)
+* [Create a simple VpnHood Client for Android](Create-a-simple-VpnHood-Client-for-Xamarin)
+
+
