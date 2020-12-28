@@ -28,7 +28,9 @@ Here is all enough to establish a VPN connection.
             var vpnHoodClient = new VpnHoodClient(packetCapture, clientId, token, new ClientOptions() {});
 
             vpnHoodClient.Connect().Wait();
-            Console.WriteLine("VpnHood Client Is Running! Open your browser and browse the Internet! Press Ctrl+C to stop.");
+
+            Console.WriteLine("VpnHood Client Is Running!");
+            Console.WriteLine("Open your browser and browse the Internet! Press Ctrl+C to stop.");
             while (vpnHoodClient.State == ClientState.Disposed)
                 Thread.Sleep(1000);
         }
