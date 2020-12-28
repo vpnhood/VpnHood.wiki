@@ -1,4 +1,5 @@
 VpnHood is a portable VPN client & server and highly customizable through NuGet packages on [NuGet Gallery](https://www.nuget.org/packages?q=vpnhood).
+Here is NuGet packages that you may need. Other packages are used internally and you don't need them.
 
 ## Client
 ### VpnHood.Client  
@@ -9,6 +10,12 @@ Readymade Vpn App skeleton for VpnHood clients. You just need to add build a UI 
 
 ### VpnHood.Client.App.UI
 A local web Server that provide a set of REST api so you can create a SPA and serve it.
+
+### VpnHood.Client.Device.WinDivert
+VpnHood client device provider for Windows using WinDivert.
+
+### VpnHood.Client.Device.Android
+VpnHood client device provider for Android using Android VpnService.
 
 ## Server
 ### VpnHood.Server
