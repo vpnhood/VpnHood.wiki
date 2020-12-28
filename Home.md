@@ -9,7 +9,7 @@ Welcome to the VpnHood wiki!
 
 # Developing
 * [VpnHood NuGet Packages](VpnHood-NuGet-Packages)
-* [Create a simple VpnHood Client for Window](Create-a-simple-VpnHood-Client-for-Windows)
-* [Create a simple VpnHood Client for Android](Create-a-simple-VpnHood-Client-for-Xamarin)
+* [Create a simple VPN Client for Window](Create-a-simple-VPN-Client-for-Windows)
+* [Create a simple VPN Client for Android](Create-a-simple-VPN-Client-for-Android)
 
 
