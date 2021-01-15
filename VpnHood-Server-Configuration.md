@@ -5,9 +5,24 @@ If there is no "appsettings.json" file, the default value is shown below will be
 
 ```json
 {
+  "Port": 443,
   "RestBaseUrl": null,
   "RestAuthHeader": null,
-  "Port": 443,
-  "IsDebugMode": false
+  "IsDiagnoseMode": false
 }
 ```
+### Port
+The listening port for server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 are special and normal users are not allowed to run on some servers.
+Default is 443. 
+
+### RestBaseUrl
+The url of AccessServer which provide RestAccessServer. Set it to null to use VpnHood built-in simple file access server. The simple file access server is adequate to run a server.
+Default: null
+
+### RestAuthHeader
+Auth header for the RestAccessServer. eg "Bearer eysxew5346ty...."
+Default: null
+
+### IsDiagnoseMode
+Must be true to log some packet deep level logging. It puts much overhead on your machine if you set it to true.
+Default: false
