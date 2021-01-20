@@ -6,7 +6,7 @@ Unfortunately there is no any package for Linux yet but you can run it on Linux 
 ```
 dotnet VpnHoodServer.dll gen
 ```
-3. Copy the access key and execute:
+3. Copy the access key then execute:
 ```
 dotnet VpnHoodServer.dll
 ```
