@@ -2,7 +2,7 @@ Welcome to the VpnHood wiki!
 
 # General
 * [How does VpnHood work?](How-does-VpnHood-work!)
-* [Can a network provider block VpnHood?](https://github.com/vpnhood/VpnHood/blob/main/Can-a-network-provider-block-VpnHood)
+* [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 
 # How to
