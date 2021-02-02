@@ -3,6 +3,7 @@ Welcome to the VpnHood wiki!
 # General
 * [How does VpnHood work?](How-does-VpnHood-work!)
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
+* [Can a VPN server monitor or change my internet traffic?](Can-a-VPN-server-monitor-or-change-my-internet-traffic]
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 
 # How to
