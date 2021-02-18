@@ -15,15 +15,17 @@ https://docs.microsoft.com/en-us/dotnet/core/install/linux
 sudo dotnet /opt/VpnHoodServer/launcher/run.dll gen
 ```
 
-## Start / Stop
+## Start / Stop by Service
 You can start / stop the VpnHoodServer if you choose "Auto Start" in installation script.
 
-To **start** VpnHoodServer:
 ```
+sudo systemctl stop VpnHoodServer
 sudo systemctl start VpnHoodServer
 ```
 
-To **stop** VpnHoodServer:
+## Start / Stop without service
 ```
-sudo systemctl stop VpnHoodServer
+sudo /opt/VpnHoodServer/launcher/run.dll stop
+sudo /opt/VpnHoodServer/launcher/run.dll start
 ```
+
