@@ -25,7 +25,7 @@ sudo systemctl start VpnHoodServer
 
 ## Start / Stop without service
 ```
-sudo /opt/VpnHoodServer/launcher/run.dll stop
-sudo /opt/VpnHoodServer/launcher/run.dll start
+sudo dotnet /opt/VpnHoodServer/launcher/run.dll stop
+sudo dotnet /opt/VpnHoodServer/launcher/run.dll start
 ```
 
