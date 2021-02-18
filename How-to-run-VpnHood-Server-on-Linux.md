@@ -1,7 +1,7 @@
 # Root Access
 This installation required root access. If you don't have a root access check the following page:
 <br/>
-[Run VpnHood Server on Linux without ROOT access](Run-VpnHood-Server-on-Linux-without-ROOT-access)
+[How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)
 
 1. run the following command
 ```
