@@ -1,17 +1,29 @@
-# Root Access
 This installation required root access. If you don't have a root access check the following page:
 <br/>
 [How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)
 
-1. run the following command
+## Run the following Bash command
 ```
-$ sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
+```
+The script ask you for installing .NET5 Runtime that works on Ubunto. If you encounter any problem just try to install .NET5 Runtime manually by the following link: 
+<br>
+https://docs.microsoft.com/en-us/dotnet/core/install/linux
+
+## Run the following command to generate an access key
+```
+sudo dotnet /opt/VpnHoodServer/launcher/run.dll gen
 ```
 
-1. Install .NET5 Runtime:   https://docs.microsoft.com/en-us/dotnet/core/install/linux
-2. Download [VpnHoodServer.zip](https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer.zip) and extract it
-3. Go to the latest version (1.x.x) and execute: 
+## Start / Stop
+You can start / stop the VpnHoodServer if you choose "Auto Start" in installation script.
+
+To **start** VpnHoodServer:
 ```
-sudo dotnet /opt/VpnHoodServer/VpnHoodServer.dll gen
+sudo systemctl start VpnHoodServer
 ```
 
+To **stop** VpnHoodServer:
+```
+sudo systemctl stop VpnHoodServer
+```
