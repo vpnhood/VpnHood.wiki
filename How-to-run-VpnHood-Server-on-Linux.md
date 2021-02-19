@@ -29,4 +29,4 @@ sudo dotnet /opt/VpnHoodServer/launcher/run.dll stop
 sudo dotnet /opt/VpnHoodServer/launcher/run.dll start
 ```
 ## Configuration
-VpnHood Server runs on port 443 (HTTPS) by default without any configuration. For more information check [VpnHood Server Configuration](../VpnHood-Server-Configuration).
+VpnHood Server runs on port 443 (HTTPS) by default without any configuration. For more information check [VpnHood Server Configuration](VpnHood-Server-Configuration).
