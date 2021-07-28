@@ -1,7 +1,7 @@
 VpnHood is a portable VPN client & server. It is highly customizable through NuGet packages on [NuGet Gallery](https://www.nuget.org/packages?q=vpnhood).
 <br/>
 
-## Client
+# Client
 ### VpnHood.Client  
 Establish a connection to a VpnHood server. If you need to create a VpnApp client, we recommend using VpnHood.Client.App.
 
@@ -17,7 +17,7 @@ VpnHood client device provider for Windows using WinDivert.
 ### VpnHood.Client.Device.Android
 VpnHood client device provider for Android using Android VpnService.
 
-## Server
+# Server
 ### VpnHood.Server
 The core of VpnHood server. It can listen and accept connections from VpnHood clients.
 
