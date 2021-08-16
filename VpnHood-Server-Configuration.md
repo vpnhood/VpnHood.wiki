@@ -6,7 +6,7 @@ If there is no "appsettings.json" file, the default value is shown below will be
 **appsettings.json**
 ```json
 {
-  "ListenerEndPoint": "0.0.0.0:443",
+  "EndPoint": "0.0.0.0:443",
   "RestBaseUrl": null,
   "RestAuthHeader": null,
   "IsDiagnoseMode": false
