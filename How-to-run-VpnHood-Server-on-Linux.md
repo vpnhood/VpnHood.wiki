@@ -6,7 +6,7 @@ This installation required root access. If you don't have a root access check th
 ```
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
 ```
-The script ask you for installing .NET5 Runtime that works on Ubunto. If you encounter any problem just try to install .NET5 Runtime manually by the following link: 
+The script ask you for installing .NET Runtime. If you encounter any problem just try to install .NET Runtime manually by the following link: 
 <br>
 https://docs.microsoft.com/en-us/dotnet/core/install/linux
 
