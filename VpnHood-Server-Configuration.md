@@ -8,7 +8,7 @@ If there is no "appsettings.json" file, the default value is shown below will be
 {
   "EndPoint": "0.0.0.0:443",
   "RestBaseUrl": null,
-  "RestAuthHeader": null,
+  "RestAuthorization": null,
   "IsDiagnoseMode": false
 }
 ```
