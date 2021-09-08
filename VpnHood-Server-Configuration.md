@@ -21,7 +21,7 @@ The url of AccessServer which provide RestAccessServer. Set it to null to use Vp
 **Sample**: "https:://myacceess-server.com/access"\
 **Default**: null
 
-### RestAuthHeader
+### RestAuthorization
 Auth header for the RestAccessServer.\
 **Sample**: "Bearer eysxew5346ty..."\
 **Default**: null
