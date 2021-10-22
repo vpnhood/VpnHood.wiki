@@ -19,7 +19,7 @@ Use this to connect the VpnHood server to a remote Access Server. Set it to null
 **Default**: null
 
 ### TcpEndPoints
-The TCP listening port for server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 are special and normal users are not allowed to run on some servers.
+The TCP listening ports on your server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 are special and normal users are not allowed to run on some servers.
 **Default**: "0.0.0.0:443"
 
 ### SslCertificatesPassword
