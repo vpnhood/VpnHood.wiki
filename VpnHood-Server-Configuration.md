@@ -15,7 +15,7 @@ If there is no "appsettings.json" file, the default value is shown below will be
 }
 ```
 ### RestAccessServer
-Use this to connect the VpnHood server to a remote Access Server. Set it to null to use VpnHood built-in simple file access server. The simple file access server is enough to run a server.\
+Use this to connect the VpnHood server to an enterprise Access Server. Set it to null to use VpnHood built-in simple file access server. The simple file access server is enough to run a server.\
 **Default**: null
 
 ### TcpEndPoints
