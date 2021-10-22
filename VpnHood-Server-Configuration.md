@@ -22,6 +22,9 @@ Use this to connect the VpnHood server to a remote Access Server. Set it to null
 The TCP listening port for server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 are special and normal users are not allowed to run on some servers.
 **Default**: "0.0.0.0:443"
 
+### SslCertificatesPassword
+VpnHood generated a random self-singed certificate with the name of "default.pfx". You need to specify its password here if you changed it with a password-protected pfx.
+
 ### IsDiagnoseMode
 Must be true to log some packet deep level logging. It puts much overhead on your machine if you set it to true.\
 **Default**: false
