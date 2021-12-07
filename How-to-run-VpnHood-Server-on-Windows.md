@@ -10,7 +10,7 @@ Running VpnHood Server is so easy! You don't need administrator access or config
 3. Go to the latest version (2.x.x) and in command prompt or PowerShell execute: **./VpnHoodServer.exe gen**
 4. Copy the access key and execute **./VpnHoodServer.exe**
 
-Done
+Done.
 
 Feel free to ask any us any questions you have in [Discussions](https://github.com/vpnhood/VpnHood/discussions).
 
