@@ -1,5 +1,5 @@
 ## What is VpnHood Access Server?
-VpnHood Access Server is an enterprise and centralized cloud that lets you install and manage your VpnHood servers in one place with UI and RESTful API. 
+VpnHood Access Server is an enterprise and centralized cloud service that lets you install and manage your VpnHood servers in one place with UI and RESTful API. 
 
 ## Is It Free?
 VpnHood Access Server is free, but we do not provide any server yet. So you need to have a server (VPS or dedicated) from a cloud provider, which is not free. 
