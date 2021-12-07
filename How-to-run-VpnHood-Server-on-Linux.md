@@ -2,6 +2,8 @@ This installation required root access. If you don't have a root access check th
 <br/>
 [How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)
 
+**Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. see [VpnHood Access Server](VpnHood-Access-Server).
+
 ## Run the following Bash command
 ```
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
