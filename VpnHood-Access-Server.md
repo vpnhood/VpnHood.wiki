@@ -5,7 +5,7 @@ VpnHood Access Server is an enterprise and centralized cloud service that lets y
 VpnHood Access Server is free, but we do not provide any server yet. So you need to have a server (VPS or dedicated) from a cloud provider, which is not free then you can manage it by VpnHood Access Server.
 
 ## Can I install VpnHood Server in my server without Access Server?
-Yes, VpnHood is a free, open-source project. It has a small built-in File Base Access Server that lets you install it on your server without VpnHood Access Server. VpnHood Access Server gives you many more features, such as load balancing between your servers, reports, server monitoring, User management and UI.
+Yes, VpnHood is a free open-source project. It has a small built-in File Base Access Server that lets you install it on your server without VpnHood Access Server. VpnHood Access Server gives you many more features, such as load balancing between your servers, reports, server monitoring, User management and UI.
 
 ## How to use it?
 Do the following steps:
