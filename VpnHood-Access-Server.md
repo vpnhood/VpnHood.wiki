@@ -14,4 +14,4 @@ Do the following steps:
 1. Go to Access Token and press the "key" button o get the access key
 1. Use the access key for your VpnHood clients.
 
-![Login to VpnHood Access Server](images/access-server.png)
+<a href="https://console.vpnhood.com" target="_blank"><img src="https://github.com/vpnhood/VpnHood/wiki/images/access-server.png"></a>
