@@ -8,4 +8,4 @@ Please note that even if a VPN server doesn't do the above, the hosting company 
 
 For example, if three people use a VPN server and someone open wikipedia.com, the VPN server hosting can see who is connected to Wikipedia, but it can't see which page he is visiting. The machine hosting company can also see the VPN machine opens Wikipedia, but it doesn't know who actually opens the Wikipedia. 
 
-**NOTE:** VpnHood server default implementation does not monitor or try to extract domain accessed by client.
+**NOTE:** VpnHood Public Servers keep logs of IP activities for 30 days.
