@@ -13,3 +13,5 @@ Do the following steps:
 1. Add a server and follow the steps to install VpnHood server on your server
 1. Go to Access Token and press the "key" button o get the access key
 1. Use the access key for your VpnHood clients.
+
+![Login to VpnHood Access Server](images/access-server.png)
