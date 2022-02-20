@@ -35,7 +35,7 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 The TCP listening ports on your server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 are special and regular users are not allowed to run on some servers.
 
 ### SslCertificatesPassword
-VpnHood generated a random self-signed certificate as "default.pfx". You need to specify its password here if you changed it with a password-protected pfx.\
+VpnHood generated a random self-signed certificate as "default.pfx". You need to specify its password here if you changed it with a password-protected pfx.
 
 ## TrackingOptions 
 ### LogLocalPort
@@ -67,4 +67,4 @@ The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP conn
 
 ## Misc
 ### IsDiagnoseMode
-It must be true to log some packet deep-level logging. It puts much overhead on your machine if you set it to true.\
+It must be true to log some packet deep-level logging. It puts much overhead on your machine if you set it to true.
