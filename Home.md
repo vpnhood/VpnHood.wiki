@@ -10,6 +10,7 @@ Welcome to the VpnHood wiki!
 # How to
 * [Run VpnHood Server on Windows](How-to-run-VpnHood-Server-on-Windows)
 * [Run VpnHood Server on Linux](How-to-run-VpnHood-Server-on-Linux)
+* [Run VpnHood Server on Linux using docker](How-to-run-VpnHood-Server-on-Linux-using-docker)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
 
 # Developing
