@@ -1,4 +1,4 @@
-This installation required root access. If you don't have a root access check the following page:
+This installation required root access. If you don't have root access check the following page:
 <br/>
 [How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)
 
@@ -8,7 +8,7 @@ This installation required root access. If you don't have a root access check th
 ```
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
 ```
-The script ask you for installing .NET Runtime. If you encounter any problem just try to install .NET Runtime manually by the following link: 
+The script asks you for installing .NET Runtime. If you encounter any problem just try to install .NET Runtime manually by the following link: 
 <br>
 https://docs.microsoft.com/en-us/dotnet/core/install/linux
 
@@ -18,7 +18,7 @@ sudo dotnet /opt/VpnHoodServer/launcher/run.dll gen
 ```
 
 ## Start / Stop by Service
-You can start / stop the VpnHoodServer if you choose "Auto Start" in installation script.
+You can start / stop the VpnHoodServer if you choose "Auto Start" in the installation script.
 
 ```
 sudo systemctl stop VpnHoodServer
