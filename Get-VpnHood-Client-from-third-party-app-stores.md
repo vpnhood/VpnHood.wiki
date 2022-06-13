@@ -1,7 +1,7 @@
 You can download VpnHood Client from the following third-party App Stores managed by other contributers.
 
 ```diff
-@@ WARNING: @@ These are and unofficial stores and Vpnhood DOES NOT manage, upload and test the packages on these stores. 
+@@ WARNING:  These are and unofficial stores and Vpnhood DOES NOT manage, upload and test the packages on these stores. @@
 ```
 **Downloading a software application from a third-party app store that infects your smartphone or tablet with malicious software.**
 **Such malware could enable someone to take control of your device. It might give hackers access to your contacts, passwords, and financial accounts.**
