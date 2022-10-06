@@ -5,7 +5,7 @@ To install VpnHoodServer by docker, you can run the following command. It instal
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer.docker.sh)"
 ```
 
-To config VpnHood, you can put the configuration files in "/opt/VpnHoodServer.
+To config VpnHood, you can put the configuration files in "/opt/VpnHoodServer".
 
 # Manual Installation
 
