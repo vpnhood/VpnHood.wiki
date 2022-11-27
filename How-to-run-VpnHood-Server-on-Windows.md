@@ -5,13 +5,15 @@ Running VpnHood Server is so easy! You don't need administrator access or config
 * You don't need a Windows Server, you can run the VpnHood server on any Windows such as Windows 10 or Windows Servers 2016+
 
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. see [VpnHood Access Server](VpnHood-Access-Server).
+**Note**: Use Powershell to run the following command as Administrator
 
-1) Run the following command as Administrator:
+## To install
 ```powershell
-powershell -exec bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls,Tls11,Tls12,Ssl3'; iwr('https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-ps1.exe')|iex"
+[Net.ServicePointManager]::SecurityProtocol = "Tls,Tls11,Tls12,Ssl3";
+iwr("https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-ps1.exe")|iex;
 ```
 
-2) To generate an AccessKey run the following code:
+## To generate an AccessKey
 ```powershell
 CD "$Env:Programfiles\VpnHood\VpnHoodServer";
 ./vhserver.ps1 gen
