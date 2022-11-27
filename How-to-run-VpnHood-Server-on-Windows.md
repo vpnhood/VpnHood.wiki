@@ -5,7 +5,7 @@ Running VpnHood Server is so easy! You don't need administrator access or config
 * You don't need a Windows Server, you can run the VpnHood server on any Windows such as Windows 10 or Windows Servers 2016+
 
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. see [VpnHood Access Server](VpnHood-Access-Server).
-**Note**: Use Powershell to run the following command as Administrator
+**Note**: Use Powershell to run the following command as **Administrator**.
 
 ## To install
 ```powershell
