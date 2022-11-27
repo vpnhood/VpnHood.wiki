@@ -16,7 +16,7 @@ iwr("https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-p
 ## To generate an AccessKey
 ```powershell
 CD "$Env:Programfiles\VpnHood\VpnHoodServer";
-./vhserver.ps1 gen
+./vhserver.ps1 gen;
 ```
 
 Done.
