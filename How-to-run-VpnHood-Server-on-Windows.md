@@ -7,13 +7,13 @@ Running VpnHood Server is so easy! You don't need administrator access or config
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. see [VpnHood Access Server](VpnHood-Access-Server).
 **Note**: Use Powershell to run the following command as **Administrator**.
 
-## To install
+## installation
 ```powershell
 [Net.ServicePointManager]::SecurityProtocol = "Tls,Tls11,Tls12,Ssl3";
 iwr("https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-ps1.exe")|iex;
 ```
 
-## To generate an AccessKey
+## Generating an AccessKey
 ```powershell
 CD "$Env:Programfiles\VpnHood\VpnHoodServer";
 ./vhserver.ps1 gen;
