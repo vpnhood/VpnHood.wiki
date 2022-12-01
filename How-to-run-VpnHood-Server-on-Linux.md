@@ -6,7 +6,7 @@ This installation required root access. If you don't have root access check the 
 
 ## Run the following Bash command
 ```
-sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/download/v2.4.320/VpnHoodServer-linux-x64.sh)"
 ```
 The script asks you for installing .NET Runtime. If you encounter any problem just try to install .NET Runtime manually by the following link: 
 <br>
