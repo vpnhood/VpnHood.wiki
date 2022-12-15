@@ -10,8 +10,7 @@ Running VpnHood Server is so easy! You don't need administrator access or config
 
 ## installation
 ```powershell
-[Net.ServicePointManager]::SecurityProtocol = "Tls,Tls11,Tls12,Ssl3";
-iwr("https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-win-x64.ps1")|iex;
+[Net.ServicePointManager]::SecurityProtocol = "Tls,Tls11,Tls12"; iwr("https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-win-x64.ps1")|iex;
 ```
 
 ## Generating an AccessKey
