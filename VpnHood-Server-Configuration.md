@@ -17,10 +17,10 @@ If there is no "appsettings.json" file, the default value shown below will be us
       "TrackDestinationPort": false
     },
     "Session": {
-      "Timeout": 600,
-      "UdpTimeout": 60,
-      "TcpTimeout": 900,
-      "IcmpTimeout": 30,
+      "Timeout": "01:00:00",
+      "UdpTimeout": "00:00:01",
+      "TcpTimeout": "00:15:00",
+      "IcmpTimeout": "00:30:00",
       "MaxDatagramChannelCount": 8,
       "MaxUdpPortCount": 0,
       "TcpBufferSize": 8192
