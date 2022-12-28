@@ -1,5 +1,8 @@
 VpnHood Server does not need many configurations. The vpnHood server uses the default value for any item you remove.
-You can config the server by putting **"appsettings.json"** in the root folder of the VpnHood server beside "publish.json".
+You can config the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of storage folder is:
+
+* **Linux** > /opt/VpnHoodServer/storage
+* **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
 
 If there is no "appsettings.json" file, the default value shown below will be used.
 
