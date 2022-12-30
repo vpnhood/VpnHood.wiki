@@ -21,7 +21,7 @@ If there is no "appsettings.json" file, the default value shown below will be us
     },
     "Session": {
       "Timeout": "01:00:00",
-      "UdpTimeout": "00:00:01",
+      "UdpTimeout": "00:01:00",
       "TcpTimeout": "00:15:00",
       "IcmpTimeout": "00:30:00",
       "MaxDatagramChannelCount": 8,
