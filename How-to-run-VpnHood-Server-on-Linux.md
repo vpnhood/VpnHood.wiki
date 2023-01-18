@@ -4,10 +4,15 @@ This installation required root access. If you don't have root access check the 
 
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. see [VpnHood Access Server](VpnHood-Access-Server).
 
-## Run the following Bash command
+## Run the following Bash command for x64 architecture
 ```
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-linux-x64.sh)"
 ```
+## Run the following Bash command for arm64 architecture
+```
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-linux-arm64.sh)"
+```
+
 
 ## Run the following command to generate an access key
 ```
