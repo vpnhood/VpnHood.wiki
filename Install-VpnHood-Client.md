@@ -1,4 +1,4 @@
-Please install or update from one of the following locations. 
+Please install or update VpnHood! Client from one of the following locations. 
 
 ➡️ You may need to uninstall the previous version if you have already installed it from a different source.
 
