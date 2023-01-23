@@ -9,4 +9,4 @@ Please install or update VpnHood! Client from one of the following locations.
 src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" width="200"></a>
 
 # Windows
-<a href="https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-Win-x64.exe"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-win.png" width="200"></a>
+<a href="https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-win-x64.exe"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-win.png" width="200"></a>
