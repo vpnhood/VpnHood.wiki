@@ -1,6 +1,7 @@
 Welcome to the VpnHood wiki!
 
 # General
+* [Client Installation?](Install)
 * [How does VpnHood work?](How-does-VpnHood-work)
 * [VpnHood Access Server](VpnHood-Access-Server)
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
