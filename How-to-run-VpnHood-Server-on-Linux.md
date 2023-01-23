@@ -4,17 +4,19 @@ This installation required root access. If you don't have root access check the 
 
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. see [VpnHood Access Server](VpnHood-Access-Server).
 
-## Run the following Bash command
+## Run the following Bash command for x64 architecture
 ```
-sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/install-linux.sh)"
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-linux-x64.sh)"
 ```
-The script asks you for installing .NET Runtime. If you encounter any problem just try to install .NET Runtime manually by the following link: 
-<br>
-https://docs.microsoft.com/en-us/dotnet/core/install/linux
+## Run the following Bash command for arm64 architecture
+```
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer-linux-arm64.sh)"
+```
+
 
 ## Run the following command to generate an access key
 ```
-sudo dotnet /opt/VpnHoodServer/launcher/run.dll gen
+sudo /opt/VpnHoodServer/vhserver gen
 ```
 
 ## Start / Stop by Service
@@ -27,8 +29,8 @@ sudo systemctl start VpnHoodServer
 
 ## Start / Stop without service
 ```
-sudo dotnet /opt/VpnHoodServer/launcher/run.dll stop
-sudo dotnet /opt/VpnHoodServer/launcher/run.dll start
+sudo /opt/VpnHoodServer/vhserver stop
+sudo /opt/VpnHoodServer/vhserver start
 ```
 ## Configuration
 VpnHood Server runs on port 443 (HTTPS) by default without any configuration. For more information check [VpnHood Server Configuration](VpnHood-Server-Configuration).

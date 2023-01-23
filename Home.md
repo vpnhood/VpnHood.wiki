@@ -1,6 +1,7 @@
 Welcome to the VpnHood wiki!
 
 # General
+* [Install VpnHood Client](Install)
 * [How does VpnHood work?](How-does-VpnHood-work)
 * [VpnHood Access Server](VpnHood-Access-Server)
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
@@ -11,6 +12,7 @@ Welcome to the VpnHood wiki!
 * [Run VpnHood Server on Windows](How-to-run-VpnHood-Server-on-Windows)
 * [Run VpnHood Server on Linux](How-to-run-VpnHood-Server-on-Linux)
 * [Run VpnHood Server on Linux using docker](How-to-run-VpnHood-Server-on-Linux-using-docker)
+* [Uninstall VpnHood Server from Linux](How-to-uninstall-VpnHood-Server-from-Linux)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
 
 # Developing

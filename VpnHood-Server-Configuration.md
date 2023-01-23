@@ -1,7 +1,10 @@
-VpnHood Server does not need many configurations. VpnHood server uses the default value for any item you remove.
-You can config the server by putting **"appsettings.json"** in the root folder of the VpnHood server beside "publish.json".
+VpnHood Server does not need many configurations. The vpnHood server uses the default value for any item you remove.
+You can config the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of storage folder is:
 
-If there is no "appsettings.json" file, the default value is shown below will be used.
+* **Linux** > /opt/VpnHoodServer/storage
+* **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
+
+If there is no "appsettings.json" file, the default value shown below will be used.
 
 **appsettings.json**
 ```json
@@ -10,15 +13,17 @@ If there is no "appsettings.json" file, the default value is shown below will be
   "FileAccessServer": {
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "SslCertificatesPassword": null,
-    "TrackingOptions": {
-      "LogLocalPort": false,
-      "LogClientIp": false
+    "Tracking": {
+      "TrackClientIp": false,
+      "TrackLocalPort": false,
+      "TrackDestinationIp": false,
+      "TrackDestinationPort": false
     },
-    "SessionOptions": {
-      "Timeout": 600,
-      "UdpTimeout": 60,
-      "TcpTimeout": 900,
-      "IcmpTimeout": 30,
+    "Session": {
+      "Timeout": "01:00:00",
+      "UdpTimeout": "00:01:00",
+      "TcpTimeout": "00:15:00",
+      "IcmpTimeout": "00:30:00",
       "MaxDatagramChannelCount": 8,
       "MaxUdpPortCount": 0,
       "TcpBufferSize": 8192
@@ -32,19 +37,25 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 
 ## FileAccessServer
 ### TcpEndPoints
-The TCP listening ports on your server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 are special and regular users are not allowed to run on some servers.
+The TCP listening ports on your server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 is special and regular users are not allowed to run on some servers.
 
 ### SslCertificatesPassword
 VpnHood generated a random self-signed certificate as "default.pfx". You need to specify its password here if you changed it with a password-protected pfx.
 
-## TrackingOptions 
-### LogLocalPort
+## Tracking
+### TrackClientIp
+If true, then the VpnHood server logs the client's IP along with the session number.
+
+### TrackLocalPort
 If true, then the VpnHood server logs every local port number opened to the outside world along with the session number.
 
-### LogClientIp
-If true, then the VpnHood server logs client's IP along with the session number.
+### TrackDestinationIp
+If true, then the VpnHood server logs the redacted destination IP requested by the user.
 
-## SessionOptions
+### TrackDestinationPort
+If true, then the VpnHood server logs the destination port requested by the user.
+
+## Session
 ### Timeout
 VpnHood server closes idle sessions after this period in seconds.
 
