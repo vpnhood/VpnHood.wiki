@@ -1,10 +1,10 @@
-VpnHood Server does not need many configurations. The vpnHood server uses the default value for any item you remove.
-You can config the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of storage folder is:
+VpnHood Server can be a few configurations. The vpnHood server uses the default value for any item you remove.
+You can config the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of the storage folder is:
 
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
 
-If there is no "appsettings.json" file, the default value shown below will be used.
+The default value shown below will be used if there is no "appsettings.json" file.
 
 **appsettings.json**
 ```json
@@ -47,14 +47,14 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 The TCP listening ports on your server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 is special and regular users are not allowed to run on some servers.
 
 ### SslCertificatesPassword
-VpnHood generated a random self-signed certificate as "default.pfx". You need to specify its password here if you changed it with a password-protected pfx.
+VpnHood generated a random self-signed certificate as "default.pfx". If you changed it with a password-protected pfx, you need to specify its password here.
 
 ## Tracking
 ### TrackClientIp
-If true, then the VpnHood server logs the client's IP along with the session number.
+If true, the VpnHood server logs the client's IP and the session number.
 
 ### TrackLocalPort
-If true, then the VpnHood server logs every local port number opened to the outside world along with the session number.
+If true, the VpnHood server logs every local port number opened to the outside world along with the session number.
 
 ### TrackDestinationIp
 If true, then the VpnHood server logs the redacted destination IP requested by the user.
@@ -70,10 +70,10 @@ VpnHood server closes idle sessions after this period in seconds.
 VpnHood server's internal NAT closes UDP ports to the outside world after this period in seconds. It is the same as ordinary NAT.
 
 ### TcpTimeout
-VpnHood server closes idle TCP sessions after this period in seconds. Detecting dead TCP connections is a challenging decision; VpnHood uses keep alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
+VpnHood server closes idle TCP sessions after this period in seconds. Detecting dead TCP connections is challenging; VpnHood uses keep alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
 
 ### MaxDatagramChannelCount
-It limits the maximum allowed TcpDatagram channel from a client. VpnHood server closes old TCP channels if a VpnHood client request more. VpnHood client reads this value from the server and does not request more TcpDatagram channels suppressing the user config.
+It limits the maximum allowed TcpDatagram channel from a client. VpnHood server closes old TCP channels if a VpnHood client requests more. VpnHood client reads this value from the server and does not request more TcpDatagram channels suppressing the user config.
 
 **Note**: This value does not affect when using UdpChannel. There is only one UdpChannel in UDP mode.
 
@@ -82,6 +82,10 @@ It limits the maximum concurrent UDP port from a client. Ordinary users merely n
 
 ### TcpBufferSize
 The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes much memory if many users connect to your server, especially if you increase this value, so the default value is highly recommended. 
+
+## NetFilter
+### ExcludeLocalNetwork
+if true, the server's local network will be unreachable for clients.
 
 ## Misc
 ### IsDiagnoseMode
