@@ -87,6 +87,14 @@ The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP conn
 ### ExcludeLocalNetwork
 if true, the server's local network will be unreachable for clients.
 
+### PacketCaptureIncludeIpRanges
+Filter networks at kernel mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x".
+Filtering with PacketCapture is faster, but its item number is limited. Too many items will throw an error on clients' devices. Use IncludeIpRanges instead.
+
+### IncludeIpRanges
+Filter networks at user mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x"
+Many networks can be set, but it is slower than PacketCaptureIncludeIpRanges.
+
 ## Misc
 ### IsDiagnoseMode
 It must be true to log some packet deep-level logging. It puts much overhead on your machine if you set it to true.
