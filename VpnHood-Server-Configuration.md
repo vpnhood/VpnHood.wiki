@@ -27,7 +27,14 @@ If there is no "appsettings.json" file, the default value shown below will be us
       "MaxDatagramChannelCount": 8,
       "MaxUdpPortCount": 0,
       "TcpBufferSize": 8192
-    }
+    },
+    "NetFilter": {
+      "ExcludeLocalNetwork": true,
+      "PacketCaptureIncludeIpRanges": ["0.0.0.0/0", "::/0"],
+      "PacketCaptureExcludeIpRanges": [],
+      "IncludeIpRanges": ["0.0.0.0/0", "::/0"],
+      "ExcludeIpRanges": []
+    },
   },
   "IsDiagnoseMode": false
 }
