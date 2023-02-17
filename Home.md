@@ -20,6 +20,10 @@ Welcome to the VpnHood wiki!
 * [Create a simple VPN Client for Window](Create-a-simple-VPN-Client-for-Windows)
 * [Create a simple VPN Client for Android](Create-a-simple-VPN-Client-for-Android)
 
+# Server Issues
+* [Address Already In Use](Address-Already-In-Use)
+
+
 # Reference
 * [VpnHood Server Configuration](VpnHood-Server-Configuration)
 
