@@ -30,11 +30,11 @@ The default value shown below will be used if there is no "appsettings.json" fil
     },
     "NetFilter": {
       "ExcludeLocalNetwork": true,
-      "PacketCaptureIncludeIpRanges": ["0.0.0.0/0", "::/0"],
+      "PacketCaptureIncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
       "PacketCaptureExcludeIpRanges": [],
-      "IncludeIpRanges": ["0.0.0.0/0", "::/0"],
+      "IncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
       "ExcludeIpRanges": []
-    },
+    }
   },
   "IsDiagnoseMode": false
 }
