@@ -26,7 +26,9 @@ The default value shown below will be used if there is no "appsettings.json" fil
       "IcmpTimeout": "00:30:00",
       "MaxDatagramChannelCount": 8,
       "MaxUdpPortCount": 0,
-      "TcpBufferSize": 8192
+      "TcpBufferSize": 8192,
+      "TcpKernelSendBufferSize": null,
+      "TcpKernelReceiveBufferSize": null
     },
     "NetFilter": {
       "ExcludeLocalNetwork": true,
@@ -82,6 +84,16 @@ It limits the maximum concurrent UDP port from a client. Ordinary users merely n
 
 ### TcpBufferSize
 The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes much memory if many users connect to your server, especially if you increase this value, so the default value is highly recommended. 
+
+### TcpKernelSendBufferSize
+Set null to let OS decide. See the following document for more information.
+
+[TcpClient.SendBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.sendbuffersize)
+
+### TcpKernelReceiveBufferSize
+Set null to let OS decide. See the following document for more information.
+
+[TcpClient.ReceiveBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.receivebuffersize)
 
 ## NetFilter
 ### ExcludeLocalNetwork
