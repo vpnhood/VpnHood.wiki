@@ -7,7 +7,7 @@ sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest
 
 You can use the following command to generate an AccessKey if you don't use VpnHood Access Server:
 ```sh
-docker run vpnhood/vpnhoodserver gen
+docker run -v "/opt/VpnHoodServer/storage:/app/storage" "vpnhood/vpnhoodserver" gen
 ```
 
 To config VpnHood, you can put the configuration files in "/opt/VpnHoodServer".
