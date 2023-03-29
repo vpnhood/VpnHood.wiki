@@ -17,7 +17,7 @@ Welcome to the VpnHood wiki!
 
 # Developing
 * [VpnHood NuGet Packages](VpnHood-NuGet-Packages)
-* [Create a simple VPN Client for Window](Create-a-simple-VPN-Client-for-Windows)
+* [Create a simple VPN Client for Windows](Create-a-simple-VPN-Client-for-Windows)
 * [Create a simple VPN Client for Android](Create-a-simple-VPN-Client-for-Android)
 
 # Server Issues
@@ -27,5 +27,5 @@ Welcome to the VpnHood wiki!
 * [VpnHood Server Configuration](VpnHood-Server-Configuration)
 
 # FAQ
-* [Why VpnHood redact Destination IPs?](Why-VpnHood-redact-Destination-IPs)
+* [Why VpnHood redact Destination IPs?](Why-does-VpnHood-redact-Destination-IPs)
 
