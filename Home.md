@@ -23,7 +23,9 @@ Welcome to the VpnHood wiki!
 # Server Issues
 * [Address Already In Use](Address-Already-In-Use)
 
-
 # Reference
 * [VpnHood Server Configuration](VpnHood-Server-Configuration)
+
+# FAQ
+* [Why VpnHood redact Destination IPs?](Why-VpnHood-redact-Destination-IPs)
 
