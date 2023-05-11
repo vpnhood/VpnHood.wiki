@@ -4,7 +4,7 @@ You can config the server by putting **"appsettings.json"** in the storage folde
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
 
-The default value shown below will be used if there is no "appsettings.json" file.
+The default value below will be used if there is no "appsettings.json" file.
 
 **appsettings.json**
 ```json
@@ -12,6 +12,7 @@ The default value shown below will be used if there is no "appsettings.json" fil
   "RestAccessServer": null,
   "FileAccessServer": {
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
+    "TcpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "SslCertificatesPassword": null,
     "Tracking": {
       "TrackClientIp": false,
@@ -46,7 +47,12 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 
 ## FileAccessServer
 ### TcpEndPoints
-The TCP listening ports on your server. VpnHood server does not require any root or admin access, but listening to the TCP/IP port numbers below 1024 is special and regular users are not allowed to run on some servers.
+The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
+
+### UdpEndPoints
+The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means random port.
+**Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP uses for TCP.
+
 
 ### SslCertificatesPassword
 VpnHood generated a random self-signed certificate as "default.pfx". If you changed it with a password-protected pfx, you need to specify its password here.
@@ -56,7 +62,7 @@ VpnHood generated a random self-signed certificate as "default.pfx". If you chan
 If true, the VpnHood server logs the client's IP and the session number.
 
 ### TrackLocalPort
-If true, the VpnHood server logs every local port number opened to the outside world along with the session number.
+If true, the VpnHood server logs every local port number opened to the outside world and the session number.
 
 ### TrackDestinationIp
 If true, then the VpnHood server logs the redacted destination IP requested by the user.
