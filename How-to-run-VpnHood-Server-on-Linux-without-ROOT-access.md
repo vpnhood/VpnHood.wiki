@@ -20,3 +20,4 @@ VpnHoodServer gen
 ```
 VpnHoodServer gen
 ```
+4. Copy the generated access key started with vh:// and use it in the client app
