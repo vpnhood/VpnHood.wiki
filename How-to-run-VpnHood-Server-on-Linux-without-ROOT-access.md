@@ -7,9 +7,12 @@ chmod +x VpnHoodServer
 ```
 
 3. Start VpnHoodServer
+```
+./VpnHoodServer
+```
 4. Generate an access key for your client run by the following command or use [VpnHood Access Server](https://github.com/vpnhood/VpnHood/wiki/VpnHood-Access-Server)
 ```
-VpnHoodServer gen
+./VpnHoodServer gen
 ```
 5. Copy the generated access key started with vh:// and use it in the client app
 
@@ -17,8 +20,11 @@ VpnHoodServer gen
 1. Download VpnHoodServer and extract it [Windows Server x64](https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/VpnHoodServer-win-x64.zip)
 2. Go to the VpnHoodServer/<LatestVersion>
 3. Start VpnHoodServer
+```
+./VpnHoodServer
+```
 4. Generate an access key for your client run by the following command or use [VpnHood Access Server](https://github.com/vpnhood/VpnHood/wiki/VpnHood-Access-Server)
 ```
-VpnHoodServer gen
+./VpnHoodServer gen
 ```
 5. Copy the generated access key started with vh:// and use it in the client app
