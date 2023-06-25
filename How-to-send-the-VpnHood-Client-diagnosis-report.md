@@ -11,6 +11,7 @@ To send the VpnHood Client diagnosis report, please follow these steps:
 
    <img src="https://github.com/vpnhood/VpnHood/assets/72891124/e9762f33-8e1c-4044-9f83-593d4e85a08f" width="200">
    <img src="https://github.com/vpnhood/VpnHood/assets/72891124/4c8e29e2-9171-423f-bcca-4ad8c95ab333" width="400">
+
 👉 If you send the report and want to follow up, you need to include the report reference number in your email.
 
 
