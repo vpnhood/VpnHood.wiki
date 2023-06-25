@@ -29,4 +29,5 @@ Welcome to the VpnHood wiki!
 # FAQ
 * [Why VpnHood redact Destination IPs?](Why-does-VpnHood-redact-Destination-IPs)
 * [How Google detects my location when I use a VPN?](How-Google-detects-my-location-when-I-use-a-VPN)
+* [Send a client diagnosis report?]
 
