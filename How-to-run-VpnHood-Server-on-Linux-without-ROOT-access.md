@@ -1,5 +1,10 @@
 # Linux
 
+## Limitation 
+* Without root access, VpnHood can not run on port <= 1024
+* Without root access, Ping (Echo) is not supported
+
+## Instruction 
 1. Download VpnHoodServer and extract it. [Linux arm64](https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/VpnHoodServer-linux-arm64.tar.gz) or [Linux x64](https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/VpnHoodServer-linux-x64.tar.gz)
 2. Go to the VpnHoodServer/<LatestVersion> directory and make the VpnHoodServer file executable
 ```sh
