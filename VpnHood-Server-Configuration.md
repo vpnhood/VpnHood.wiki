@@ -9,7 +9,7 @@ The default value below will be used if there is no "appsettings.json" file.
 **appsettings.json**
 ```json
 {
-  "RestAccessServer": null,
+  "HttpAccessServer": null,
   "FileAccessServer": {
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "TcpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
