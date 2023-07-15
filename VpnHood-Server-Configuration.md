@@ -26,7 +26,8 @@ The default value below will be used if there is no "appsettings.json" file.
       "TcpTimeout": "00:15:00",
       "IcmpTimeout": "00:30:00",
       "MaxDatagramChannelCount": 8,
-      "MaxUdpPortCount": 0,
+      "MaxUdpClientCount": null,
+      "MaxIcmpClientCount": null,
       "TcpBufferSize": 8192,
       "TcpKernelSendBufferSize": null,
       "TcpKernelReceiveBufferSize": null
