@@ -30,6 +30,5 @@ Creating the container:
 docker run --network host --volume /opt/VpnHoodServer:/app/storage --name MyVpnHoodServer -d vpnhood/vpnhoodserver
 ```
 
-**Note**: VpnHood needs "host network mode," which is not supported on Docker Desktop for Mac, Docker Desktop for Windows, or Docker EE for Windows Server. [More Info about host NetWorking](https://docs.docker.com/network/host/).
-
-So, If you install it using a bridge network, you can not connect to your VpnHoodServer by UDP because VpnHoodServer listens to random UDP ports.
+👉 "host network mode," is not supported on Docker Desktop for Mac, Docker Desktop for Windows, or Docker EE for Windows Server. So, If you install it using a bridge network, you need to configure the UDP and TCP port mapping.
+[More Info about host NetWorking](https://docs.docker.com/network/host/).
