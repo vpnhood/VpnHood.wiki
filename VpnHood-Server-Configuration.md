@@ -9,8 +9,8 @@ The default value below will be used if there is no "appsettings.json" file.
 **appsettings.json**
 ```json
 {
-  "HttpAccessServer": null,
-  "FileAccessServer": {
+  "HttpAccessManager": null,
+  "FileAccessManager": {
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "SslCertificatesPassword": null,
@@ -43,10 +43,10 @@ The default value below will be used if there is no "appsettings.json" file.
   "IsDiagnoseMode": false
 }
 ```
-### RestAccessServer
+### HttpAccessManager
 Use this to connect the VpnHood server to an enterprise Access Server. Please set it to null to use VpnHood's built-in simple file access server. A simple file access server is enough to run a server.
 
-## FileAccessServer
+## HttpAccessManager
 ### TcpEndPoints
 The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
 
