@@ -12,7 +12,7 @@ The default value below will be used if there is no "appsettings.json" file.
   "HttpAccessServer": null,
   "FileAccessServer": {
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
-    "TcpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
+    "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "SslCertificatesPassword": null,
     "Tracking": {
       "TrackClientIp": false,
