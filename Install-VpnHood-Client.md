@@ -1,10 +1,10 @@
 Please install or update VpnHood! Client from one of the following locations. 
 
+# Android
 ➡️ You may need to uninstall the previous version if you have already installed it from a different source.
 
-➡️ Use GitHub as an **alternative download** if you don't have access to google play at this time.
+➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
 
-# Android
 <a href="https://play.google.com/store/apps/details?id=com.vpnhood.client.android"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-google-play.png" width="200"></a>
 <a href="https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-android.apk"><img src="https://github.com/vpnhood/VpnHood/wiki/images/get-it-on-github.png" width="200"></a>
 <a href="https://github.com/vpnhood/VpnHood/wiki/Get-VpnHood-Client-from-third-party-app-stores"><img 
