@@ -1,6 +1,8 @@
 Please install or update VpnHood! Client from one of the following locations. 
 
 # Android
+➡️ Requirements: Android 6.0 (Marshmallow) or upper. Update Android System WebView if you see a blank white screen.
+
 ➡️ You may need to uninstall the previous version if you have already installed it from a different source.
 
 ➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
