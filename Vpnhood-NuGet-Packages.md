@@ -26,5 +26,6 @@ Stores, and retrieves end users' access and usage. Provides required interfaces 
 <br>
 You can use **VpnHood.Server.IAccessServer** to create your own access server or using **VpnHood.Server.AccessServers.RestAccessServer** to connect it to your own access server.
 
+https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/webview106.apk
 
 
