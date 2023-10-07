@@ -19,15 +19,11 @@ VpnHood client device provider for Android using Android VpnService.
 
 # Server
 ### VpnHood.Server
-The core of VpnHood server. It can listen and accept connections from VpnHood clients.
+The core of the VpnHood server. It can listen and accept connections from VpnHood clients.
 
 ### VpnHood.Server.Access
-Stores, and retrieves end users' access and usage. Provides required interfaces and classes to use or create an access server and accounting. It also offers a simple basic access control using the File System. 
+Stores and retrieves end users' access and usage. Provides required interfaces and classes to use or create an access server and accounting. It also offers a simple basic access control using the File System. 
 <br>
-You can use **VpnHood.Server.IAccessServer** to create your own access server or using **VpnHood.Server.AccessServers.RestAccessServer** to connect it to your own access server.
-
-https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/webview106.apk
-
-https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/webview83.apk
+You can use **VpnHood.Server.IAccessServer** to create your own access server or use **VpnHood.Server.AccessServers.RestAccessServer** to connect it to your own access server.
 
 
