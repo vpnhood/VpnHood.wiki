@@ -4,5 +4,5 @@ The VpnHood app can not work correctly if your Android System WebView is too old
 
 ➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
 
-<a href="https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/webview106.apk"><img src="https://github.com/vpnhood/VpnHood/wiki/images/get-apk-on-github.png" width="200"></a>
+<a href="https://github.com/vpnhood/VpnHood/releases/download/v3.0.429/AndroidSystemWebview-106.apk"><img src="https://github.com/vpnhood/VpnHood/wiki/images/get-apk-on-github.png" width="200"></a>
 
