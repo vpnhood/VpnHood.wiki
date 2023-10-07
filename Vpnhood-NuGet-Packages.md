@@ -28,4 +28,6 @@ You can use **VpnHood.Server.IAccessServer** to create your own access server or
 
 https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/webview106.apk
 
+https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/webview83.apk
+
 
