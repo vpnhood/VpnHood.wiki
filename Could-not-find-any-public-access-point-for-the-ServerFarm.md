@@ -2,4 +2,6 @@ This error indicates that there are no public EndPoints configured for your farm
 
 If you don't have a valid domain, go to a server in your farm and specify an IP address as "public in token". Make sure that the IP address can be reached by your VPN user.
 
-![image](https://github.com/vpnhood/VpnHood/assets/72891124/e1d9e662-fd0e-4417-9945-b529dac66af9)
+➡️ To change the settings, you need to turn off "Automatic Configuration"
+
+![image](https://github.com/vpnhood/VpnHood/assets/72891124/894a5dbd-b23a-4119-9bae-6faa82241f9a)
