@@ -4,4 +4,4 @@ If you don't have a valid domain, go to a server in your farm and specify an IP 
 
 ➡️ To change the settings, you need to turn off "Automatic Configuration"
 
-![image](https://github.com/vpnhood/VpnHood/assets/72891124/894a5dbd-b23a-4119-9bae-6faa82241f9a)
+![image](https://github.com/vpnhood/VpnHood/assets/72891124/fa735f9a-9881-44bf-bb33-62954db30cc1)
