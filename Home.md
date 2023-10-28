@@ -22,7 +22,7 @@ Welcome to the VpnHood wiki!
 
 # Server Issues
 * [Address Already In Use](Address-Already-In-Use)
-* [Could not find any public access point for the ServerFarm]
+* [Could not find any public access point for the ServerFarm](Could-not-find-any-public-access-point-for-the-ServerFarm)
 
 # Reference
 * [VpnHood Server Configuration](VpnHood-Server-Configuration)
