@@ -1,4 +1,4 @@
-We are very sorry for any inconvenience that may be caused by the auto-updates, and we understand your concern about potential failures resulting from these updates. If you wish to disable automatic updates, you can do so by stopping the VpnHoodUpdater service with the following command:
+VpnHood Auto-Update is crucial to maintaining your server. However, we are very sorry for any inconvenience the auto-updates may cause, and we understand your concern about potential failures resulting from these updates. If you wish to disable automatic updates, you can do so by stopping the VpnHoodUpdater service with the following command:
 
 Run the following command after installing or updating VpnHood servers
 ```sh
