@@ -14,7 +14,7 @@ Welcome to the VpnHood wiki!
 * [Run VpnHood Server on Linux using docker](How-to-run-VpnHood-Server-on-Linux-using-docker)
 * [Uninstall VpnHood Server from Linux](How-to-uninstall-VpnHood-Server-from-Linux)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
-* [Disabling VpnHood Server Auto Update](Disabling-VpnHood-Server-Auto‐Update)
+* [Disabling VpnHood Server Auto Update](Disabling‐VpnHood‐Server‐Auto‐Update)
 
 # Developing
 * [VpnHood NuGet Packages](VpnHood-NuGet-Packages)
