@@ -3,7 +3,7 @@ To send the VpnHood Client diagnosis report, please follow these steps:
 1. Click the menu button, represented by three vertical dots in the top-right corner.
 2. From the menu options, select "Diagnose."
 
-   <img src="https://github.com/vpnhood/VpnHood/assets/72891124/7bfc1d6d-19f0-4275-a913-ce533c033b67" width="200">
+   <img src="https://github.com/vpnhood/VpnHood/assets/72891124/f72db76c-5479-4ff9-9d3c-6fbaf927a9a9" width="200">
 
 3. Try to work with your network, such as browsing somewhere and reproducing the issue, then disconnect the VpnHood.
 4. A report will be automatically generated.
