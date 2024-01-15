@@ -56,10 +56,11 @@ set true if the domain is valid, and clients should try to get the IP via DNS.
 
 ### HostPort
 Used when IsValidHostName is true.
-The default is null, and VpnHoodServer tries to find it automatically from TcpEndPoints.
+The default is null, and the VpnHood Server tries to find it automatically from TcpEndPoints.
 
 ### PublicEndPoints
 The server's public TCP endpoint is embedded in the client access token, but it's not required if IsValidHostName is true.
+The default is null, and VpnHood uses TcpEndPoints when it is null.
 
 ### TcpEndPoints
 The TCP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
@@ -69,7 +70,7 @@ The UDP listening ports on your server. VpnHood server does not require root or 
 **Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP for TCP.
 
 ### SslCertificatesPassword
-VpnHood generated a random self-signed certificate as "default.pfx". If you changed it with a password-protected pfto specify its password here.
+Set the password of "default.pfx" if any.
 
 ## Tracking
 ### TrackClientIp
