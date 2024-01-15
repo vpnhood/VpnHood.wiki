@@ -1,5 +1,5 @@
 VpnHood Server can be a few configurations. The vpnHood server uses the default value for any item you remove.
-You can config the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of the storage folder is:
+You can configure the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of the storage folder is:
 
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
@@ -11,6 +11,10 @@ The default value below will be used if there is no "appsettings.json" file.
 {
   "HttpAccessManager": null,
   "FileAccessManager": {
+    "HostPort": null,
+    "IsValidHostName": false,
+    "PublicEndPoints": [ "x.x.x.x:443", "[::]:443" ],
+    "ServerTokenUrl": "https://domain/server-token",
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "SslCertificatesPassword": null,
@@ -46,17 +50,22 @@ The default value below will be used if there is no "appsettings.json" file.
 ### HttpAccessManager
 Use this to connect the VpnHood server to an enterprise Access Server. Please set it to null to use VpnHood's built-in simple file access server. A simple file access server is enough to run a server.
 
-## HttpAccessManager
+## FileAccessManager
+### PublicEndPoints
+The server's public TCP endpoint is embedded in the client access token, but it's not required if IsValidHostName is true.
+
+### IsValidHostName
+
 ### TcpEndPoints
-The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
+The TCP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
 
 ### UdpEndPoints
 The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means random port.
-**Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP uses for TCP.
+**Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP for TCP.
 
 
 ### SslCertificatesPassword
-VpnHood generated a random self-signed certificate as "default.pfx". If you changed it with a password-protected pfx, you need to specify its password here.
+VpnHood generated a random self-signed certificate as "default.pfx". If you changed it with a password-protected pfto specify its password here.
 
 ## Tracking
 ### TrackClientIp
@@ -72,17 +81,17 @@ If true, then the VpnHood server logs the redacted destination IP requested by t
 If true, then the VpnHood server logs the destination port requested by the user.
 
 ## Session
-### Timeout
-VpnHood server closes idle sessions after this period in seconds.
+### TimeoThe ut
+VpnHood server closes idle sessions seconds ns after this period.
 
 ### UdpTimeout
-VpnHood server's internal NAT closes UDP ports to the outside world after this period in seconds. It is the same as ordinary NAT.
+VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordinary NAT.
 
 ### TcpTimeout
-VpnHood server closes idle TCP sessions after this period in seconds. Detecting dead TCP connections is challenging; VpnHood uses keep alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
+VpnHood server closes idle TCP sessions after this period. Detecting dead TCP connections is challenging; VpnHood uses keep alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
 
 ### MaxDatagramChannelCount
-It limits the maximum allowed TcpDatagram channel from a client. VpnHood server closes old TCP channels if a VpnHood client requests more. VpnHood client reads this value from the server and does not request more TcpDatagram channels suppressing the user config.
+It limits the maximum allowed TcpDatagram channel from a client. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TcpDatagram channels suppressing their configuration.
 
 **Note**: This value does not affect when using UdpChannel. There is only one UdpChannel in UDP mode.
 
