@@ -11,10 +11,10 @@ The default value below will be used if there is no "appsettings.json" file.
 {
   "HttpAccessManager": null,
   "FileAccessManager": {
+    "ServerTokenUrl": "https://domain/server-token",
     "HostPort": null,
     "IsValidHostName": false,
     "PublicEndPoints": [ "x.x.x.x:443", "[::]:443" ],
-    "ServerTokenUrl": "https://domain/server-token",
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "SslCertificatesPassword": null,
@@ -51,6 +51,10 @@ The default value below will be used if there is no "appsettings.json" file.
 Use this to connect the VpnHood server to an enterprise Access Server. Please set it to null to use VpnHood's built-in simple file access server. A simple file access server is enough to run a server.
 
 ## FileAccessManager
+### ServerTokenUrl
+The URL of the recent encrypted server token that points to shared server credentials between clients. Uploading the encrypted server token to this URI is optional, but required if set.
+the default is null and ignored if not set.
+
 ### IsValidHostName
 set true if the domain is valid, and clients should try to get the IP via DNS.
 
