@@ -51,10 +51,15 @@ The default value below will be used if there is no "appsettings.json" file.
 Use this to connect the VpnHood server to an enterprise Access Server. Please set it to null to use VpnHood's built-in simple file access server. A simple file access server is enough to run a server.
 
 ## FileAccessManager
+### IsValidHostName
+set true if the domain is valid, and clients should try to get the IP via DNS.
+
+### HostPort
+Used when IsValidHostName is true.
+The default is null, and VpnHoodServer tries to find it automatically from TcpEndPoints.
+
 ### PublicEndPoints
 The server's public TCP endpoint is embedded in the client access token, but it's not required if IsValidHostName is true.
-
-### IsValidHostName
 
 ### TcpEndPoints
 The TCP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
@@ -62,7 +67,6 @@ The TCP listening ports on your server. VpnHood server does not require root or 
 ### UdpEndPoints
 The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means random port.
 **Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP for TCP.
-
 
 ### SslCertificatesPassword
 VpnHood generated a random self-signed certificate as "default.pfx". If you changed it with a password-protected pfto specify its password here.
@@ -82,7 +86,7 @@ If true, then the VpnHood server logs the destination port requested by the user
 
 ## Session
 ### TimeoThe ut
-VpnHood server closes idle sessions seconds ns after this period.
+VpnHood server closes idle sessions after this period.
 
 ### UdpTimeout
 VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordinary NAT.
