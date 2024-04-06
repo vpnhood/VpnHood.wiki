@@ -1,5 +1,5 @@
 VpnHood Server can be a few configurations. The vpnHood server uses the default value for any item you remove.
-You can configure the server by putting **"appsettings.json"** in the storage folder of the VpnHood server. The default location of the storage folder is:
+You can configure the server by putting **"appsettings.json"** in the VpnHood server's storage folder. The default location of the storage folder is:
 
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
@@ -17,6 +17,7 @@ The default value below will be used if there is no "appsettings.json" file.
     "PublicEndPoints": [ "x.x.x.x:443", "[::]:443" ],
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
+    "DnsServers": [ "0.0.0.0:0", "[::]:0" ],
     "SslCertificatesPassword": null,
     "Tracking": {
       "TrackClientIp": false,
@@ -52,8 +53,8 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 
 ## FileAccessManager
 ### ServerTokenUrl
-The URL of the recent encrypted server token that points to shared server credentials between clients. Uploading the encrypted server token to this URI is optional, but required if set.
-the default is null and ignored if not set.
+The URL of the recently encrypted server token points to shared server credentials between clients. Uploading the encrypted server token to this URI is optional but required if it is set.
+The default is null and ignored if not set.
 
 ### IsValidHostName
 set true if the domain is valid, and clients should try to get the IP via DNS.
@@ -72,6 +73,11 @@ The TCP listening ports on your server. VpnHood server does not require root or 
 ### UdpEndPoints
 The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means random port.
 **Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP for TCP.
+
+### DnsServers
+The recommended DNS servers for clients. It always adds to your included network range.
+Users can override this value only if the server has not excluded the client's DNS servers from its supported network address range.
+The default DNS servers are chosen by the client app. In most cases, this is Google DNS servers.
 
 ### SslCertificatesPassword
 Set the password of "default.pfx" if any.
@@ -122,7 +128,7 @@ Set null to let OS decide. See the following document for more information.
 
 ## NetFilter
 ### ExcludeLocalNetwork
-if true, the server's local network will be unreachable for clients.
+If true, the server's local network will be unreachable to clients.
 
 ### PacketCaptureIncludeIpRanges
 Filter networks at kernel mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x".
