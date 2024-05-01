@@ -1,5 +1,3 @@
-Please install or update VpnHood! Client from one of the following locations. 
-
 # VpnHood! Client
 <img src="https://github.com/vpnhood/VpnHood/wiki/images/vpnhood-client-banner.webp" width="400"/>
 
