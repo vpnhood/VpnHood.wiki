@@ -3,7 +3,7 @@ Welcome to the VpnHood wiki!
 # General
 * [Install VpnHood Client](Install-VpnHood-Client)
 * [How does VpnHood work?](How-does-VpnHood-work)
-* [VpnHood Access Server](VpnHood-Access-Server)
+* [VpnHood Access Manager](VpnHood-Access-Server)
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
 * [Can a VPN server monitor or change my internet traffic?](Can-a-VPN-server-monitor-or-change-my-internet-traffic)
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
@@ -22,6 +22,7 @@ Welcome to the VpnHood wiki!
 
 # Server Issues
 * [Address Already In Use](Address-Already-In-Use)
+* [Could not find any public access point for the ServerFarm](Could-not-find-any-public-access-point-for-the-ServerFarm)
 
 # Reference
 * [VpnHood Server Configuration](VpnHood-Server-Configuration)
