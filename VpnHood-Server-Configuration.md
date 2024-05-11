@@ -38,7 +38,7 @@ The default value below will be used if there is no "appsettings.json" file.
       "TcpKernelReceiveBufferSize": null
     },
     "NetFilter": {
-      "ExcludeLocalNetwork": true,
+      "IncludeLocalNetwork": false,
       "PacketCaptureIncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
       "PacketCaptureExcludeIpRanges": [],
       "IncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
@@ -127,8 +127,9 @@ Set null to let OS decide. See the following document for more information.
 [TcpClient.ReceiveBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.receivebuffersize)
 
 ## NetFilter
-### ExcludeLocalNetwork
-If true, the server's local network will be unreachable to clients.
+### IncludeLocalNetwork
+If false, the server's local network (LAN) will be unreachable to clients. In other words, all local network requests will be routed to the VPN server if set to true.
+The default is false.
 
 ### PacketCaptureIncludeIpRanges
 Filter networks at kernel mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x".
