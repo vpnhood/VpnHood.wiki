@@ -17,7 +17,7 @@ The default value below will be used if there is no "appsettings.json" file.
     "PublicEndPoints": [ "x.x.x.x:443", "[::]:443" ],
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
-    "DnsServers": [ "0.0.0.0:0", "[::]:0" ],
+    "DnsServers": [ "0.0.0.0:0", "[::]" ],
     "SslCertificatesPassword": null,
     "Tracking": {
       "TrackClientIp": false,
