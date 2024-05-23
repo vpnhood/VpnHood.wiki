@@ -19,6 +19,7 @@ The default value below will be used if there is no "appsettings.json" file.
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "DnsServers": [ "0.0.0.0:0", "[::]" ],
     "SslCertificatesPassword": null,
+    "ReplyAccessKey": true,
     "Tracking": {
       "TrackClientIp": false,
       "TrackLocalPort": false,
@@ -81,6 +82,9 @@ The default DNS servers are chosen by the client app. In most cases, this is Goo
 
 ### SslCertificatesPassword
 Set the password of "default.pfx" if any.
+
+### ReplyAccessKey
+return recent client AccessKkey if true.
 
 ## Tracking
 ### TrackClientIp
