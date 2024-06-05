@@ -7,5 +7,5 @@ Note: This method does not apply to the VpnHood Server Docker.
 Note: Use Powershell to run the following command as Administrator.
 
 ```powershell
-schtasks /End /TN "VpnHoodServer"; schtasks /End /TN "VpnHoodServer"; rmdir -Force "${env:ProgramFiles}/VpnHood/VpnHoodServer"
+schtasks /End /TN "VpnHoodServer"; schtasks /Delete /F /TN "VpnHoodServer"; schtasks /End /TN "VpnHoodUpdater"; schtasks /Delete /F /TN "VpnHoodUpdater"; rmdir -Force "${env:ProgramFiles}/VpnHood/VpnHoodServer"
 ```
