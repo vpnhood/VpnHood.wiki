@@ -18,6 +18,7 @@ The default value below will be used if there is no "appsettings.json" file.
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
     "DnsServers": [ "0.0.0.0:0", "[::]" ],
+    "AddListenerIpsToNetwork": null,
     "SslCertificatesPassword": null,
     "ReplyAccessKey": true,
     "Tracking": {
@@ -78,13 +79,18 @@ The UDP listening ports on your server. VpnHood server does not require root or 
 ### DnsServers
 The recommended DNS servers for clients. It always adds to your included network range.
 Users can override this value only if the server has not excluded the client's DNS servers from its supported network address range.
-The default DNS servers are chosen by the client app. In most cases, this is Google DNS servers.
+The client app chooses the default DNS servers. In most cases, this is Google DNS servers.
+
+### AddListenerIpsToNetwork
+Specifies the network interface name for auto-configuration. If set, the listener IPs will be added to the given network interface. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<betwork_interface_name>".
+
+**Note**: Only supported on Linux
 
 ### SslCertificatesPassword
 Set the password of "default.pfx" if any.
 
 ### ReplyAccessKey
-return recent client AccessKkey if true.
+Push recent client AccessKey to the client if true.
 
 ## Tracking
 ### TrackClientIp
@@ -100,19 +106,19 @@ If true, then the VpnHood server logs the redacted destination IP requested by t
 If true, then the VpnHood server logs the destination port requested by the user.
 
 ## Session
-### TimeoThe ut
-VpnHood server closes idle sessions after this period.
+### Timeout
+The VpnHood server will close idle sessions after this period.
 
 ### UdpTimeout
 VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordinary NAT.
 
 ### TcpTimeout
-VpnHood server closes idle TCP sessions after this period. Detecting dead TCP connections is challenging; VpnHood uses keep alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
+The VpnHood server closes idle TCP sessions after this period. Detecting dead TCP connections is challenging, so VpnHood uses keep-alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
 
 ### MaxDatagramChannelCount
-It limits the maximum allowed TcpDatagram channel from a client. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TcpDatagram channels suppressing their configuration.
+It limits the maximum number of TcpDatagram channels a client can access. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TcpDatagram channels suppressing their configuration.
 
-**Note**: This value does not affect when using UdpChannel. There is only one UdpChannel in UDP mode.
+**Note**: This value does not affect the use of UdpChannel. There is only one UdpChannel in UDP mode.
 
 ### MaxUdpPortCount
 It limits the maximum concurrent UDP port from a client. Ordinary users merely need to open more than 100 simultaneous UDP ports unless they use torrent apps. The default is 0, which means unlimited.
