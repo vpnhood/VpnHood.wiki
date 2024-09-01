@@ -1,9 +1,9 @@
 # VpnHood! Client
 <img src="https://github.com/vpnhood/VpnHood/wiki/images/vpnhood-client-banner.webp" width="400"/>
 
-➡️ Server Keys: VpnHood Client has no built-in server key; you need to add a server key to connect.
+➡️ Server Keys: The VpnHood Client does not have a built-in server key; you need to add one to connect.
 
-➡️ Requirements: Android 6.0 (Marshmallow) or upper. Update Android System WebView if you see a blank white screen.
+➡️ Requirements: Android 7.0 (Marshmallow) or upper. Update Android System WebView if you see a blank white screen.
 
 ➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
 
