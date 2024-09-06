@@ -82,7 +82,7 @@ Users can override this value only if the server has not excluded the client's D
 The client app chooses the default DNS servers. In most cases, this is Google DNS servers.
 
 ### AddListenerIpsToNetwork
-Specifies the network interface name for auto-configuration. If set, the listener IPs will be added to the given network interface. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<betwork_interface_name>".
+Specifies the network interface name for auto-configuration. If set, the listener IPs will be added to the given network interface. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
 
 **Note**: Only supported on Linux
 
