@@ -10,8 +10,6 @@ Yes, VpnHood is a free open-source project. It has a small built-in File Base Ac
 ## How can I use the VpnHood Access Server?
 Do the following steps:
 1. log in to [https://console.vpnhood.com](https://console.vpnhood.com) via your google account
-      <br>
-      <a href="https://console.vpnhood.com" target="_blank"><img src="https://github.com/vpnhood/VpnHood/wiki/images/access-server.png"></a>
 1. Add a server and follow the steps to install the VpnHood server on your server
 1. Go to Access Token and press the "key" button to get the access key
 1. Use the access key for your VpnHood clients
