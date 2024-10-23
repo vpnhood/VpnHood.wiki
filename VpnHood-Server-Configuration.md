@@ -1,5 +1,5 @@
-VpnHood Server can be a few configurations. The vpnHood server uses the default value for any item you remove.
-You can configure the server by putting **"appsettings.json"** in the VpnHood server's storage folder. The default location of the storage folder is:
+There are several configurations for the VPNHood server. The server uses the default value for any item you remove.
+Configure the server by putting **"appsettings.json"** in the VpnHood server's storage folder. The default location of the storage folder is:
 
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
@@ -37,7 +37,9 @@ The default value below will be used if there is no "appsettings.json" file.
       "MaxIcmpClientCount": null,
       "TcpBufferSize": 8192,
       "TcpKernelSendBufferSize": null,
-      "TcpKernelReceiveBufferSize": null
+      "TcpKernelReceiveBufferSize": null,
+      "UdpSendBufferSize" null,
+      "UdpReceiveBufferSize" : null
     },
     "NetFilter": {
       "IncludeLocalNetwork": false,
@@ -74,7 +76,7 @@ The TCP listening ports on your server. VpnHood server does not require root or 
 
 ### UdpEndPoints
 The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means random port.
-**Note**: The IP address must be the same as TCP. Only the port number will be sent to clients, and clients use the same IP for TCP.
+**Note**: The IP address must be the same as TCP. Clients will only receive the port number, and they use the same IP for TCP.
 
 ### DnsServers
 The recommended DNS servers for clients. It always adds to your included network range.
@@ -82,7 +84,7 @@ Users can override this value only if the server has not excluded the client's D
 The client app chooses the default DNS servers. In most cases, this is Google DNS servers.
 
 ### AddListenerIpsToNetwork
-Specifies the network interface name for auto-configuration. If set, the listener IPs will be added to the given network interface. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
+Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
 
 **Note**: Only supported on Linux
 
@@ -113,7 +115,7 @@ The VpnHood server will close idle sessions after this period.
 VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordinary NAT.
 
 ### TcpTimeout
-The VpnHood server closes idle TCP sessions after this period. Detecting dead TCP connections is challenging, so VpnHood uses keep-alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
+The VpnHood server closes idle TCP sessions after this period. Since detecting dead TCP connections is challenging, VpnHood uses keep-alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
 
 ### MaxDatagramChannelCount
 It limits the maximum number of TcpDatagram channels a client can access. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TcpDatagram channels suppressing their configuration.
@@ -124,7 +126,7 @@ It limits the maximum number of TcpDatagram channels a client can access. VpnHoo
 It limits the maximum concurrent UDP port from a client. Ordinary users merely need to open more than 100 simultaneous UDP ports unless they use torrent apps. The default is 0, which means unlimited.
 
 ### TcpBufferSize
-The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes much memory if many users connect to your server, especially if you increase this value, so the default value is highly recommended. 
+The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes much memory if many users connect to your server, significantly if you increase this value, so the default value is highly recommended. 
 
 ### TcpKernelSendBufferSize
 Set null to let OS decide. See the following document for more information.
@@ -138,7 +140,7 @@ Set null to let OS decide. See the following document for more information.
 
 ## NetFilter
 ### IncludeLocalNetwork
-If false, the server's local network (LAN) will be unreachable to clients. In other words, all local network requests will be routed to the VPN server if set to true.
+If false, the server's local network (LAN) will be unreachable to clients. If set to true, all local network requests will be routed to the VPN server.
 The default is false.
 
 ### PacketCaptureIncludeIpRanges
