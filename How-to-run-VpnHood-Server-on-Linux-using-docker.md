@@ -2,7 +2,7 @@
 To install VpnHoodServer by docker, you can run the following command. It installs VpnHoodServer and Updater on your docker.
 
 ```sh
-sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodServer.docker.sh)"
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer.docker.sh)"
 ```
 
 You can use the following command to generate an AccessKey if you don't use VpnHood Access Server:
