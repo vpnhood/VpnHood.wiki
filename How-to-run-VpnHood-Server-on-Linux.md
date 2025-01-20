@@ -2,7 +2,7 @@ This installation required root access. If you don't have root access, check the
 <br/>
 [How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)
 
-**Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. See [VpnHood Access Server](VpnHood-Access-Server).
+**Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. See [VpnHood! MANAGER](VpnHood-Access-Server).
 
 ## Run the following Bash command for x64 architecture
 ```
