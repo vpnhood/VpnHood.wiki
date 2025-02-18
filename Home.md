@@ -1,7 +1,7 @@
 Welcome to the VpnHood wiki!
 
 # General
-* [Install VpnHood Client](Install-VpnHood-Client)
+* [Get VpnHood Client](Get-VpnHood!-CLIENT)
 * [How does VpnHood work?](How-does-VpnHood-work)
 * [VpnHood Manager](VpnHood-Manager)
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
