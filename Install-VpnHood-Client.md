@@ -1,5 +1,5 @@
 # VpnHood! CLIENT
-<img src="https://github.com/vpnhood/VpnHood/wiki/images/vpnhood-client-banner.webp" width="400"/>
+<img src="https://github.com/vpnhood/VpnHood/wiki/images/vpnhood-client-banner.webp" width="400"/><br/>
 
 ➡️ Server Keys: The VpnHood! CLIENT does not have a built-in server key; you need to add one to connect.
 
