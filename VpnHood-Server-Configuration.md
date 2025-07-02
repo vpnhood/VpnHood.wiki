@@ -39,7 +39,8 @@ The default value below will be used if there is no "appsettings.json" file.
       "TcpKernelSendBufferSize": null,
       "TcpKernelReceiveBufferSize": null,
       "UdpSendBufferSize": null,
-      "UdpReceiveBufferSize" : null
+      "UdpReceiveBufferSize" : null,
+      "UseUdpProxy2": false
     },
     "NetFilter": {
       "IncludeLocalNetwork": false,
