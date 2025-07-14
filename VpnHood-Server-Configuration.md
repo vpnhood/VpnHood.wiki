@@ -21,6 +21,7 @@ The default value below will be used if there is no "appsettings.json" file.
     "AddListenerIpsToNetwork": null,
     "SslCertificatesPassword": null,
     "ReplyAccessKey": true,
+    "LogAnonymizer": true,
     "Tracking": {
       "TrackClientIp": false,
       "TrackLocalPort": false,
@@ -49,8 +50,7 @@ The default value below will be used if there is no "appsettings.json" file.
       "IncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
       "ExcludeIpRanges": []
     }
-  },
-  "IsDiagnoseMode": false
+  }
 }
 ```
 ### HttpAccessManager
@@ -58,11 +58,11 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 
 ## FileAccessManager
 ### ServerTokenUrl
-The URL of the recently encrypted server token points to shared server credentials between clients. Uploading the encrypted server token to this URI is optional but required if it is set.
+The URL of the recently encrypted server token points to shared server credentials between clients. Uploading the encrypted server token to this URI is optional, but required if it is set.
 The default is null and ignored if not set.
 
 ### IsValidHostName
-set true if the domain is valid, and clients should try to get the IP via DNS.
+Set true if the domain is valid, and clients should try to get the IP via DNS.
 
 ### HostPort
 Used when IsValidHostName is true.
@@ -76,13 +76,13 @@ The default is null, and VpnHood uses TcpEndPoints when it is null.
 The TCP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
 
 ### UdpEndPoints
-The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means random port.
-**Note**: The IP address must be the same as TCP. Clients will only receive the port number, and they use the same IP for TCP.
+The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means a random port.
+**Note**: The IP address must be the same as TCP. Clients will only receive the port number, and they will use the same IP for TCP.
 
 ### DnsServers
 The recommended DNS servers for clients. It always adds to your included network range.
 Users can override this value only if the server has not excluded the client's DNS servers from its supported network address range.
-The client app chooses the default DNS servers. In most cases, this is Google DNS servers.
+The client app chooses the default DNS servers. In most cases, this is Google's DNS servers.
 
 ### AddListenerIpsToNetwork
 Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
@@ -93,7 +93,10 @@ Specifies the network interface name for auto-configuration. The listener IPs wi
 Set the password of "default.pfx" if any.
 
 ### ReplyAccessKey
-Push recent client AccessKey to the client if true.
+Push the recent client AccessKey to the client if true.
+
+### LogAnonymizer
+If true, sensitive information such as IP addresses will be redacted in the log file. The default is true.
 
 ## Tracking
 ### TrackClientIp
@@ -119,7 +122,7 @@ VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordin
 The VpnHood server closes idle TCP sessions after this period. Since detecting dead TCP connections is challenging, VpnHood uses keep-alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
 
 ### MaxDatagramChannelCount
-It limits the maximum number of TcpDatagram channels a client can access. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TcpDatagram channels suppressing their configuration.
+It limits the maximum number of TCP packet channels a client can access. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TCP packet channels, suppressing their configuration.
 
 **Note**: This value does not affect the use of UdpChannel. There is only one UdpChannel in UDP mode.
 
@@ -127,15 +130,15 @@ It limits the maximum number of TcpDatagram channels a client can access. VpnHoo
 It limits the maximum concurrent UDP port from a client. Ordinary users merely need to open more than 100 simultaneous UDP ports unless they use torrent apps. The default is 0, which means unlimited.
 
 ### TcpBufferSize
-The TCP buffer size for every TcpProxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes much memory if many users connect to your server, significantly if you increase this value, so the default value is highly recommended. 
+The TCP buffer size for every TCP proxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes a lot of memory if many users connect to your server, especially if you increase this value, so the default value is highly recommended. 
 
 ### TcpKernelSendBufferSize
-Set null to let OS decide. See the following document for more information.
+Set null to let the OS decide. See the following document for more information.
 
 [TcpClient.SendBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.sendbuffersize)
 
 ### TcpKernelReceiveBufferSize
-Set null to let OS decide. See the following document for more information.
+Set null to let the OS decide. See the following document for more information.
 
 [TcpClient.ReceiveBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.receivebuffersize)
 
@@ -145,11 +148,11 @@ If false, the server's local network (LAN) will be unreachable to clients. If se
 The default is false.
 
 ### PacketCaptureIncludeIpRanges
-Filter networks at kernel mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x".
+Filter networks in kernel mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x".
 Filtering with PacketCapture is faster, but its item number is limited. Too many items will throw an error on clients' devices. Use IncludeIpRanges instead.
 
 ### IncludeIpRanges
-Filter networks at user mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x"
+Filter networks in user mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x"
 Many networks can be set, but it is slower than PacketCaptureIncludeIpRanges.
 
 ## Misc
