@@ -154,7 +154,3 @@ Filtering with PacketCapture is faster, but its item number is limited. Too many
 ### IncludeIpRanges
 Filter networks in user mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x"
 Many networks can be set, but it is slower than PacketCaptureIncludeIpRanges.
-
-## Misc
-### IsDiagnoseMode
-It must be true to log some packet deep-level logging. It puts much overhead on your machine if you set it to true.
