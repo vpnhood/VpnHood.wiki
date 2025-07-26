@@ -37,12 +37,10 @@ The default value below will be used if no "appsettings.json" file is found.
       "MaxDatagramChannelCount": 8,
       "MaxUdpClientCount": null,
       "MaxIcmpClientCount": null,
-      "TcpBufferSize": 8192,
-      "TcpKernelSendBufferSize": null,
-      "TcpKernelReceiveBufferSize": null,
-      "UdpSendBufferSize": null,
-      "UdpReceiveBufferSize" : null,
-      "UseUdpProxy2": false
+      "TcpKernelBufferSize": {"Send": 0, "Receive": 0},
+      "StreamProxyBufferSize": {"Send": 0, "Receive": 0},
+      "UdpProxyBufferSize": {"Send": 0, "Receive": 0},
+      "UdpChannelBufferSize": {"Send": 0, "Receive": 0}
     },
     "NetFilter": {
       "IncludeLocalNetwork": false,
@@ -133,18 +131,20 @@ It limits the maximum number of TCP packet channels a client can access. VpnHood
 ### MaxUdpPortCount
 It limits the maximum concurrent UDP port from a client. Ordinary users typically need to open more than 100 simultaneous UDP ports, unless they use torrent applications. The default is 0, which means unlimited.
 
-### TcpBufferSize
-The TCP buffer size for every TCP proxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. The VpnHood Server consumes a significant amount of memory when many users connect to your server, especially if you increase this value. Therefore, the default value is highly recommended. 
+### StreamProxyBufferSize
+The stream buffer size for every proxy request. Each TCP proxy uses two stream connections. An ordinary user may request about 500 simultaneous stream proxies in a session. The server consumes a significant amount of memory when many users connect to your server, especially if you increase this value. Therefore, the default value is highly recommended. The default is null.
 
-### TcpKernelSendBufferSize
+### UdpProxyBufferSize
+The UDP buffer size for UpdClient. VpnHood server ignores it if the server supports a TUN adapter. It can consume a lot of memory. The default is null.
+
+### UdpChannelBufferSize
+UDP buffer size for the UpdClient of the UDP channel. The VpnHood server uses only one channel per server listening IP, so it does not consume a significant amount of memory. The default is null.
+
+### TcpKernelBufferSize
 Set null to let the OS decide. Please refer to the following document for additional information.
-
 [TcpClient.SendBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.sendbuffersize)
-
-### TcpKernelReceiveBufferSize
-Set null to let the OS decide. Please refer to the following document for more information.
-
 [TcpClient.ReceiveBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.receivebuffersize)
+
 
 ## NetFilter
 ### IncludeLocalNetwork
