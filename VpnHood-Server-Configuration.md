@@ -4,11 +4,12 @@ Configure the server by putting **"appsettings.json"** in the VpnHood server's s
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
 
-The default value below will be used if there is no "appsettings.json" file.
+The default value below will be used if no "appsettings.json" file is found.
 
 **appsettings.json**
 ```json
 {
+  "LogLevel": "Information",
   "HttpAccessManager": null,
   "FileAccessManager": {
     "ServerTokenUrl": "https://domain/server-token",
@@ -53,16 +54,19 @@ The default value below will be used if there is no "appsettings.json" file.
   }
 }
 ```
+### LogLevel
+Minimum log level of the server. It can be Trace, Debug, Information, Warning, and Error. The default is Information.
+
 ### HttpAccessManager
 Use this to connect the VpnHood server to an enterprise Access Server. Please set it to null to use VpnHood's built-in simple file access server. A simple file access server is enough to run a server.
 
 ## FileAccessManager
 ### ServerTokenUrl
-The URL of the recently encrypted server token points to shared server credentials between clients. Uploading the encrypted server token to this URI is optional, but required if it is set.
+The URL of the recently encrypted server token points to shared server credentials used by multiple clients. Uploading the encrypted server token to this URI is optional, but required if it is set.
 The default is null and ignored if not set.
 
 ### IsValidHostName
-Set true if the domain is valid, and clients should try to get the IP via DNS.
+Set to true if the domain is valid, and clients should attempt to retrieve the IP address via DNS.
 
 ### HostPort
 Used when IsValidHostName is true.
@@ -73,11 +77,11 @@ The server's public TCP endpoint is embedded in the client access token, but it'
 The default is null, and VpnHood uses TcpEndPoints when it is null.
 
 ### TcpEndPoints
-The TCP listening ports on your server. VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
+The TCP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
 
 ### UdpEndPoints
-The UDP listening ports on your server. VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means a random port.
-**Note**: The IP address must be the same as TCP. Clients will only receive the port number, and they will use the same IP for TCP.
+The UDP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means a random port is used.
+**Note**: The IP address must be the same as TCP. Clients will only receive the port number and use the same IP for TCP.
 
 ### DnsServers
 The recommended DNS servers for clients. It always adds to your included network range.
@@ -85,7 +89,7 @@ Users can override this value only if the server has not excluded the client's D
 The client app chooses the default DNS servers. In most cases, this is Google's DNS servers.
 
 ### AddListenerIpsToNetwork
-Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select a network interface, usually the first. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
+Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select the first available network interface. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
 
 **Note**: Only supported on Linux
 
@@ -103,7 +107,7 @@ If true, sensitive information such as IP addresses will be redacted in the log 
 If true, the VpnHood server logs the client's IP and the session number.
 
 ### TrackLocalPort
-If true, the VpnHood server logs every local port number opened to the outside world and the session number.
+If true, the VpnHood server logs every local port number opened to the outside world, along with the session number.
 
 ### TrackDestinationIp
 If true, then the VpnHood server logs the redacted destination IP requested by the user.
@@ -127,18 +131,18 @@ It limits the maximum number of TCP packet channels a client can access. VpnHood
 **Note**: This value does not affect the use of UdpChannel. There is only one UdpChannel in UDP mode.
 
 ### MaxUdpPortCount
-It limits the maximum concurrent UDP port from a client. Ordinary users merely need to open more than 100 simultaneous UDP ports unless they use torrent apps. The default is 0, which means unlimited.
+It limits the maximum concurrent UDP port from a client. Ordinary users typically need to open more than 100 simultaneous UDP ports, unless they use torrent applications. The default is 0, which means unlimited.
 
 ### TcpBufferSize
-The TCP buffer size for every TCP proxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. VpnHood Server consumes a lot of memory if many users connect to your server, especially if you increase this value, so the default value is highly recommended. 
+The TCP buffer size for every TCP proxy request. Each TCP proxy uses two TCP connections. An ordinary user may request about 500 simultaneous TCP proxies in a session. The VpnHood Server consumes a significant amount of memory when many users connect to your server, especially if you increase this value. Therefore, the default value is highly recommended. 
 
 ### TcpKernelSendBufferSize
-Set null to let the OS decide. See the following document for more information.
+Set null to let the OS decide. Please refer to the following document for additional information.
 
 [TcpClient.SendBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.sendbuffersize)
 
 ### TcpKernelReceiveBufferSize
-Set null to let the OS decide. See the following document for more information.
+Set null to let the OS decide. Please refer to the following document for more information.
 
 [TcpClient.ReceiveBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.receivebuffersize)
 
