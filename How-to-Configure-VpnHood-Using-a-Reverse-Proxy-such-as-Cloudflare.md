@@ -1,0 +1,25 @@
+⚠️ **Important:** Before setting up VpnHood with a reverse proxy, check the **service policy** of your reverse proxy provider to ensure VPN traffic is allowed. For most reverse proxy plans, using it for a **small user base** (around 50 people or fewer) is typically acceptable.
+
+## 1. Purchase a Domain
+You will need a domain name to point to your VpnHood server through the reverse proxy.
+
+## 2. Configure Your Reverse Proxy
+1. In your reverse proxy service (e.g., Cloudflare), **create a DNS record** that points to your VpnHood server.
+   - All DNS `A` (IPv4) or `AAAA` (IPv6) records must point to a **single server** for reverse proxy use.
+   - **Do not** configure multiple DNS records for the same domain pointing to different servers.
+     - If multiple records exist, requests from the same session may be routed to different servers, causing **unpredictable behavior**.
+
+## 3. Set Up in VpnHood Manager
+1. Log in to **VpnHood! MANAGER**.
+1. Ensure the server IP you specified in the DNS record has **Listen** set to **Yes**.
+1. Go to **Server Farm** and select your **own domain** for the **Access Point Type**.
+1. Make sure the certificate gets validated.
+
+## 4. Configure SSL/TLS Certificate
+1. In the **SSL/TLS Certificate** section:
+   - Choose **Auto-Validate** to let VpnHood automatically obtain a certificate, **OR**
+   - Upload/publish a **valid SSL/TLS certificate** for your domain.
+
+✅ After these steps, your VpnHood server will be accessible via the reverse proxy, offering improved privacy and protection from direct server exposure.
+
+ℹ️ **Note:** If your DNS record is set to **Proxy** in the reverse proxy service, all traffic will pass through the proxy and your server IP will remain hidden. If you disable the proxy for that DNS record, the VPN will connect directly to your server without using the reverse proxy.
