@@ -15,6 +15,7 @@ Welcome to the VpnHood wiki!
 * [Uninstall VpnHood Server from Linux](How-to-uninstall-VpnHood-Server-from-Linux)
 * [Uninstall VpnHood Server from Windows](How-to-uninstall-VpnHood-Server-from-Windows)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
+* [How to Configure VpnHood Server Using a Reverse Proxy such as Cloudflare](How-to-Configure-VpnHood-Using-a-Reverse-Proxy-such-as-Cloudflare)
 
 # Developing
 * [Create a simple VPN Client for Windows](Create-a-simple-VPN-Client-for-Windows)
