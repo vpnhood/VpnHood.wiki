@@ -17,7 +17,6 @@ Welcome to the VpnHood wiki!
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
 
 # Developing
-* [VpnHood NuGet Packages](VpnHood-NuGet-Packages)
 * [Create a simple VPN Client for Windows](Create-a-simple-VPN-Client-for-Windows)
 * [Create a simple VPN Client for Android](Create-a-simple-VPN-Client-for-Android)
 
