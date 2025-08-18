@@ -12,7 +12,7 @@ The default value below will be used if no "appsettings.json" file is found.
   "LogLevel": "Information",
   "HttpAccessManager": null,
   "FileAccessManager": {
-    "ServerTokenUrl": "https://domain/server-token",
+    "ServerTokenUrls": ["https://domain/server-token"],
     "HostPort": null,
     "IsValidHostName": false,
     "PublicEndPoints": [ "x.x.x.x:443", "[::]:443" ],
@@ -59,8 +59,8 @@ Minimum log level of the server. It can be Trace, Debug, Information, Warning, a
 Use this to connect the VpnHood server to an enterprise Access Server. Please set it to null to use VpnHood's built-in simple file access server. A simple file access server is enough to run a server.
 
 ## FileAccessManager
-### ServerTokenUrl
-The URL of the recently encrypted server token points to shared server credentials used by multiple clients. Uploading the encrypted server token to this URI is optional, but required if it is set.
+### ServerTokenUrls
+A list of URLs of the recent encrypted server token points to shared server credentials used by multiple clients. Uploading the encrypted server token to this URI is optional, but required if it is set.
 The default is null and ignored if not set.
 
 ### IsValidHostName
