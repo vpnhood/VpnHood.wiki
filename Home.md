@@ -9,11 +9,11 @@ Welcome to the VpnHood wiki!
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 
 # How to
-* [Run VpnHood Server on Windows](How-to-run-VpnHood-Server-on-Windows)
-* [Run VpnHood Server on Linux](How-to-run-VpnHood-Server-on-Linux)
-* [Run VpnHood Server on Linux using Docker](How-to-run-VpnHood-Server-on-Linux-using-docker)
-* [Uninstall VpnHood Server from Linux](How-to-uninstall-VpnHood-Server-from-Linux)
-* [Uninstall VpnHood Server from Windows](How-to-uninstall-VpnHood-Server-from-Windows)
+* [Run VpnHood! SERVER on Windows](How-to-run-VpnHood-Server-on-Windows)
+* [Run VpnHood! SERVER on Linux](How-to-run-VpnHood-Server-on-Linux)
+* [Run VpnHood! SERVER on Linux using Docker](How-to-run-VpnHood-Server-on-Linux-using-docker)
+* [Uninstall VpnHood! SERVER from Linux](How-to-uninstall-VpnHood-Server-from-Linux)
+* [Uninstall VpnHood! SERVER from Windows](How-to-uninstall-VpnHood-Server-from-Windows)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
 * [How to Configure VpnHood Server Using a Reverse Proxy such as Cloudflare](How-to-Configure-VpnHood-Using-a-Reverse-Proxy-such-as-Cloudflare)
 
