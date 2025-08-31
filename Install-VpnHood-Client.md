@@ -11,7 +11,7 @@
 <a href="https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-android.apk"><img src="https://github.com/vpnhood/VpnHood/wiki/images/get-apk-on-github.png" width="200"></a>
 <a href="https://apt.izzysoft.de/packages/com.vpnhood.client.android.web"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" width="200" alt="Get it at IzzyOnDroid"></a>
 <a href="https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-win-x64.msi"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-win.png" width="200"/></a>
-<a href="https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-win-x64.msi" width="200"><img src="https://github.com/user-attachments/assets/f5bca02f-6563-44d5-aca1-22828252e9a6" width="200"/></a>
+<a href="https://github.com/vpnhood/VpnHood/wiki/Install-VpnHood-Client-for-Linux" width="200"><img src="https://github.com/user-attachments/assets/f5bca02f-6563-44d5-aca1-22828252e9a6" width="200"/></a>
 
 
 
