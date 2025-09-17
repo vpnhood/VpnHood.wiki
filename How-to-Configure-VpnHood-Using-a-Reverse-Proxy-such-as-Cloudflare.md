@@ -25,10 +25,10 @@ flowchart LR
     C <-->|Service<br/>Host IPs| D((Internet))
 
     %% Box Colors
-    style A fill:#d1e7ff,stroke:#0366d6,stroke-width:1px,color:#000
-    style B fill:#e6ffe6,stroke:#2e8b57,stroke-width:1px,color:#000
-    style C fill:#fff3cd,stroke:#d4a017,stroke-width:1px,color:#000
-    style D fill:#f8d7da,stroke:#c82333,stroke-width:1px,color:#000
+    style A fill:lightgreen,stroke:green,stroke-width:1px,color:black
+    style B fill:lightcoral,stroke:red,stroke-width:1px,color:black
+    style C fill:khaki,stroke:goldenrod,stroke-width:1px,color:black
+    style D fill:lightblue,stroke:blue,stroke-width:1px,color:black
 ```
 
 ## 1. Purchase a Domain
