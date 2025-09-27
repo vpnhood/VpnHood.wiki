@@ -1,5 +1,3 @@
-# VpnHood - Cloak Mode
-
 **Cloak Mode** is VpnHood’s high-stealth transport option that deliberately *looks like a normal TCP stream/web server* instead of carrying raw IP packets. It’s designed for environments with aggressive DPI, active probing, or censorship where typical VPN packet fingerprints get blocked.
 
 <img width="600"  alt="Gemini_Generated_Image_9fg3t29fg3t29fg3" src="https://github.com/user-attachments/assets/49a5b40f-cef1-4f04-b863-abb772498b27" />
