@@ -9,7 +9,7 @@
 - If a connection probe is unauthenticated (no valid token), the server **does not** expose a VPN endpoint - it rejects the probe in a standard way (returns `401` on fake scans).  
 - Because the transport imitates common web servers and returns normal HTTP-like replies to unauthenticated clients, it blends into ordinary traffic patterns.
 
-👉 **Note for developers**: In the VpnHood source code, Cloak Mode is implemented under the internal class name **`TcpProxy`**. This was renamed in user-facing documentation to “Cloak Mode” to avoid confusion with conventional proxy protocols.
+> **Note for developers**: In the VpnHood source code, Cloak Mode is implemented under the internal class name **`TcpProxy`**. This was renamed in user-facing documentation to “Cloak Mode” to avoid confusion with conventional proxy protocols.
 
 ## Benefits
 - **High undetectability**: Extremely hard for censorship/DPI to distinguish from genuine web traffic.  
