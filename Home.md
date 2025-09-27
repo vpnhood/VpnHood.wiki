@@ -6,6 +6,7 @@ Welcome to the VpnHood wiki!
 * [VpnHood! MANAGER](VpnHood-Manager)
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
 * [Can a VPN server monitor or change my internet traffic?](Can-a-VPN-server-monitor-or-change-my-internet-traffic)
+* [VpnHood Cloak Mode](VpnHood-Cloak-Mode)
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 
 # How to
