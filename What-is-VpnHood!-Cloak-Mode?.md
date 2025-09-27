@@ -31,9 +31,5 @@
 - When you need VPN traffic to be **indistinguishable from ordinary web servers**.  
 - If you accept the **extra server cost (CPU/memory)** and potential throughput trade-offs.
 
-## Security Notes
-- **Authentication tokens are mandatory**. Unauthenticated attempts receive normal server responses (`401`) to avoid revealing VPN endpoints.  
-- Monitor server resources closely - Cloak Mode magnifies the impact of many simultaneous connections.
-
 **In short:** Cloak Mode makes VpnHood behave like a plain TCP/web server stream (SOCKS-style behavior without SOCKS fingerprints), uses a single web-standard handshake, rejects unauthenticated probes with ordinary HTTP replies, and trades extra server CPU/memory for strong stealth.  
 The default is **off** - turn it on only where needed.
