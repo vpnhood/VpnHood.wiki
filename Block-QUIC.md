@@ -8,8 +8,8 @@
 - Fortunately, many applications (including most browsers and streaming apps) automatically **fall back to TCP** when QUIC is unavailable, which works perfectly with Cloak Mode’s stream-based disguise.  
 
 ## Recommendation
-- **If Cloak Mode is enabled** → It is usually better to block QUIC. This forces applications to use TCP, improving both **reliability** and **stealth**.  
-- **If Cloak Mode is disabled** → There is no strong reason to block QUIC, as normal packet-based VPN tunneling can handle it.  
+👉  **If Cloak Mode is enabled** → It is usually better to block QUIC. This forces applications to use TCP, improving both **reliability** and **stealth**.  
+👉  **If Cloak Mode is disabled** → There is no strong reason to block QUIC, as normal packet-based VPN tunneling can handle it.  
 
 ## Summary
 Blocking QUIC ensures that applications fall back to TCP, which is compatible with Cloak Mode’s stream-based design. While most apps gracefully switch to TCP when QUIC is blocked, apps that strictly depend on QUIC will not function under Cloak Mode.  
