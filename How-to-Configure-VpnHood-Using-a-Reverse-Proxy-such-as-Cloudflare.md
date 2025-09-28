@@ -1,12 +1,35 @@
-⚠️ **Important:** Before setting up VpnHood with a reverse proxy, check the **service policy** of your reverse proxy provider to ensure VPN traffic is allowed. For most reverse proxy plans, using it for a **small user base** (around 50 people or fewer) is typically acceptable.
+⚠️ **Important:** Before setting up VpnHood with a reverse proxy, check the **service policy** of your reverse proxy provider to ensure VPN traffic is allowed. For most reverse proxy plans, using them for a **small user base** (typically around 50 people or fewer) is generally acceptable.
 
 ## Why Use a Reverse Proxy?
-A reverse proxy can hide your server’s real IP address, reducing the risk of it being blocked. However:
+A reverse proxy can conceal your server’s actual IP address, thereby reducing the risk of it being blocked. However:
 - Your **domain name** can still be blocked by certain network filters.
 - If the reverse proxy’s own IP addresses are blocked, **no clients will be able to connect** to your VpnHood server.
 
-<img width="800" height="149" alt="Untitled_2025-08-12_05-01-27" src="https://github.com/user-attachments/assets/e7ad9446-055a-420b-b874-9a1cfc13c6ac" />
+```mermaid
+---
+title: VpnHood! Topology with Reserve Proxy
+---
 
+%%{
+init: {
+  'themeVariables': {
+    'edgeLabelBackground':'transparent',
+    'fontSize': '12px'
+  }
+}}%%
+
+
+flowchart LR
+    A[VpnHood! Client] <-->|Your Domain<br/>Reserve Proxy IPs| B[Reserve Proxy]
+    B <-->|Your Domain<br/>VpnHood Server IP| C[VpnHood! SERVER]
+    C <-->|Service<br/>Host IPs| D((Internet))
+
+    %% Box Colors
+    style A fill:lightgreen,stroke:green,stroke-width:1px,color:black
+    style B fill:lightcoral,stroke:red,stroke-width:1px,color:black
+    style C fill:khaki,stroke:goldenrod,stroke-width:1px,color:black
+    style D fill:lightblue,stroke:blue,stroke-width:1px,color:black
+```
 
 ## 1. Purchase a Domain
 You will need a domain name to point to your VpnHood server through the reverse proxy.
