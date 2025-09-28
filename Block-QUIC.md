@@ -1,5 +1,5 @@
 ## Overview
-[QUIC](https://en.wikipedia.org/wiki/QUIC) is a modern, UDP-based protocol that is encrypted by design. Because it runs over UDP, its data stream cannot be extracted or redirected by firewalls or VPNs in the same way as TCP sockets. As a result, many strict firewalls simply block UDP and QUIC traffic altogether.  
+[QUIC](https://en.wikipedia.org/wiki/QUIC) is a modern, UDP-based protocol that is encrypted by design. Because it runs over UDP, its data stream cannot be extracted or redirected by firewalls or VPNs in the same way as TCP sockets. As a result, many strict firewalls block UDP and QUIC traffic altogether.  
 
 ## Why This Matters for Cloak Mode
 - When an application (e.g., YouTube) connects over QUIC/UDP, there is no TCP-like stream available to parse and redirect as a socket.  
