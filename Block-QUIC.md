@@ -8,7 +8,7 @@
 - In this case, **Cloak Mode cannot disguise the stream** and instead falls back to encrypting and encapsulating the traffic as regular IP packets.  
 - If an application **sticks to QUIC and does not fall back**, it will **not work at all** with Cloak Mode.  
 - Fortunately, many applications (including most browsers and streaming apps) automatically **fall back to TCP** when QUIC is unavailable, which works perfectly with Cloak Mode’s stream-based disguise.  
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/ddcc0bbb-7066-4319-ab56-81fe8bd0330b" />
+<img width="660"  alt="QUIC-Blocked" src="https://github.com/user-attachments/assets/7632493b-7184-447d-bba9-c0091cab3e29" />
 
 
 ## Recommendation
