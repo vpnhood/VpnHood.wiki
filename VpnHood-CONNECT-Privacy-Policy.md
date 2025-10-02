@@ -1,4 +1,4 @@
-# VpnHood! CLIENT - Privacy Policy
+# VpnHood! CONNECT - Privacy Policy
 
 This page informs website visitors about our policies regarding the collection, use, and disclosure of Personal Information if they decide to use our service, the VpnHood website, or connect to our online VpnHood servers.  
 
@@ -29,7 +29,7 @@ VpnHood CONNECT servers collect anonymous analytics data, including technical in
 
 We really don't know how some VPN companies claim they don't keep any logs, yet they come up with terms of service that mention detecting unlawful activity and suspending accounts.  
 
-When you connect to our VpnHood server, which we operate, such as our free public servers, we collect information that your VpnHood client sends to us, known as Log Data. This Log Data includes technical information in the previous section, plus:  
+When you connect to our VpnHood server, which we operate, such as our free public servers, we collect information that your VpnHood CONNECT sends to us, known as Log Data. This Log Data includes technical information in the previous section, plus:  
 
 - User email and public information (if you log in)  
 - We log user IP Addresses and user activity for 30 days  
