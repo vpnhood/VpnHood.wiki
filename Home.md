@@ -8,6 +8,7 @@ Welcome to the VpnHood wiki!
 * [Can a VPN server monitor or change my internet traffic?](Can-a-VPN-server-monitor-or-change-my-internet-traffic)
 * [VpnHood Cloak Mode](VpnHood-Cloak-Mode)
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
+* [Legal](Legal)
 
 # How to
 * [Run VpnHood! SERVER on Windows](How-to-run-VpnHood-Server-on-Windows)
