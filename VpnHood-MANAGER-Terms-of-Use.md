@@ -1,4 +1,4 @@
-# VpnHood MANAGER - Terms of Use
+# VpnHood! MANAGER - Terms of Use
 
 ## SUMMARY (SIMPLIFIED)
 
