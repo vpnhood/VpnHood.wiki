@@ -7,7 +7,7 @@ The VpnHood Manager is free, but it has some limitations. You also need to have 
 ## Can I install the VpnHood Server in my server without the VpnHood Manager?
 Yes, VpnHood is a free, open-source project. It has a small built-in File Base Access Manager that lets you install it on your server without using VpnHood Manager. VpnHood Manager provides additional features, including load balancing between your servers, reports, server monitoring, User management, UI customization, and more.
 
-## How can I use the VpnHood Access Server?
+## How can I use the VpnHood Manager?
 Do the following steps:
 1. log in to [https://console.vpnhood.com](https://console.vpnhood.com) via your google account
 1. Add a server and follow the steps to install the VpnHood server on your server
