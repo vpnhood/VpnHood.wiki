@@ -4,9 +4,9 @@ This page informs website visitors about our policies regarding the collection, 
 
 If you choose to use our service, you agree to the collection and use of information under this policy. The Personal Information that we collect is used for providing and improving the service and preventing unlawful activities. We will not use or share your information with anyone except as described in this Privacy Policy.  
 
-## What VpnHood Connect Server Collects
+## What VpnHood Servers Collects
 
-VpnHood CONNECT servers collect anonymous analytics data, including technical information, and send it to Google Analytics. This data is entirely anonymous and does not relate to user information or devices. An example of this data includes the number of times the app is run, the operating system version, and device model information. Our open-source code ultimately shows that we don't send any user-identifiable information anywhere.  
+VpnHood servers collect anonymous analytics data, including technical information, and send it to Google Analytics. This data is entirely anonymous and does not relate to user information or devices. An example of this data includes the number of times the app is run, the operating system version, and device model information. Our open-source code ultimately shows that we don't send any user-identifiable information anywhere.  
 
 ## Technical information
 
