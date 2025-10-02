@@ -35,4 +35,3 @@ Welcome to the VpnHood wiki!
 * [How to send the VpnHood Client diagnosis report?](How-to-send-the-VpnHood-Client-diagnosis-report)
 * [When to Block QUIC?](Block-QUIC)
 
-
