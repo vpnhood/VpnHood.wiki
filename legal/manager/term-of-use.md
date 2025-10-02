@@ -12,8 +12,8 @@ This website is operated by VpnHood (the “Company”). For purposes of these Terms
 - **VPNHOOD, WE, US, OUR:** VpnHood Company  
 - **CLIENT:** Your clients who connect and use your VPN service  
 - **VPNHOOD SERVER:** Your VPN server that your clients connect to it  
-- **HOSTING:** Any hosting company that hosts your VpnHood Server  
-- **VPNHOOD ACCESS SERVER:** The server that manages your VpnHood Servers  
+- **HOSTING:** Any hosting company that hosts your VpnHood Server
+- **VPNHOOD MANAGER:** The server that manages your VpnHood Servers  
 - **YOU:** refers to you, as a user of the Service  
 
 By visiting our site and/or using the Service, you agree to be bound by the following terms and conditions (“Terms of Use” or “Terms”), including those additional terms and conditions and policies referenced herein and/or available by hyperlink. These Terms of Use apply to all users of the Service, including, without limitation, users who are browsers, vendors, customers, merchants, and/or contributors of content.  
@@ -136,12 +136,12 @@ These Terms of Use and any separate agreements whereby we provide you Services s
 
 ## YOUR CLIENT’S PRIVACY POLICY
 
-We store some information about your clients. Also, you can configure your VpnHood server or Access Server project to store some information about your clients. Please make sure you read our privacy policy. You are responsible for your client’s privacy policy.  
+We store some information about your clients. Also, you can configure your VpnHood server or VpnHood MANAGER project to store some information about your clients. Please make sure you read our privacy policy. You are responsible for your client’s privacy policy.  
 
 
 ## YOUR VPNHOOD SERVER
 
-You can install a VpnHood server on your server and manage it via VpnHood Access Server. We don’t care what you do in your VpnHood server if you don’t buy it from us.  
+You can install a VpnHood server on your server and manage it via VpnHood MANAGER. We don’t care what you do in your VpnHood server if you don’t buy it from us.  
 
 
 ## OUR VPNHOOD SERVER
