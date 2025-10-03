@@ -1,6 +1,6 @@
 # VpnHood! CLIENT - Privacy Policy
 
-**PLEASE NOTE:** This privacy policy applies to the official “VpnHood client” and official “VpnHood Servers”. If you obtain an AccessKey from a third party, you must read the third-party's privacy policy, which is beyond our control.  
+**PLEASE NOTE:** This privacy policy applies to the official "VpnHood client" and official "VpnHood Servers". If you obtain an AccessKey from a third party, you must read the third-party's privacy policy, which is beyond our control.  
 
 This page informs website visitors about our policies regarding the collection, use, and disclosure of Personal Information if they decide to use our service, the VpnHood website, or connect to our online VpnHood servers.  
 
@@ -23,7 +23,7 @@ VpnHood client & VpnHood server collect anonymous analytics data, such as techni
 - Architecture  
 - The number of bytes sent and received  
 
-*Note:* This applies only to the software; therefore, tracking depends on the VpnHood server you connect to. See the “Log Data” section.  
+*Note:* This applies only to the software; therefore, tracking depends on the VpnHood server you connect to. See the "Log Data" section.  
 
 ## Log Data (Applicable if you connect to our VpnHood server)
 
@@ -35,7 +35,7 @@ When you connect to our VpnHood server, which we operate, such as our free publi
 
 - User email and public information (if you log in)  
 - We log user IP Addresses and user activity for 30 days  
-- For user activity, we have to log the time, and client endpoint (IP address & Port), with a VpnHood Client Unique Device ID, and keep it for 30 days. We do not back up these log files. If the server hosting sends us “Notices of Claimed Infringement,” we use these log files to find and notify or suspend user accounts.  
+- For user activity, we have to log the time, and client endpoint (IP address & Port), with a VpnHood Client Unique Device ID, and keep it for 30 days. We do not back up these log files. If the server hosting sends us "Notices of Claimed Infringement," we use these log files to find and notify or suspend user accounts.  
 
 **Important!** We do not save your destination endpoints such as the domain, URL, or IP address you are browsing.  
 
@@ -64,7 +64,7 @@ Our Services do not address anyone under the age of 13. We do not knowingly coll
 
 ## Client Feedback & Bug Report
 
-The VpnHood client allows you to submit feedback or a log file to us to solve client technical issues. Their email field is optionally available if you would like a response from us. We also put some basic information in the client’s log file, but automatically remove sensitive client log information, such as client IP that doesn’t require debugging. Please refer to the “Technical Information” section to view the data we collect.  
+The VpnHood client allows you to submit feedback or a log file to us to solve client technical issues. Their email field is optionally available if you would like a response from us. We also put some basic information in the client’s log file, but automatically remove sensitive client log information, such as client IP that doesn’t require debugging. Please refer to the "Technical Information" section to view the data we collect.  
 
 ## Changes to This Privacy Policy
 

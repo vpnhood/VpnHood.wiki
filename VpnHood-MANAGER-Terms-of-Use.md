@@ -6,7 +6,7 @@ We have limited liability, and you are not permitted to engage in any illegal ac
 
 ## OVERVIEW
 
-This website is operated by VpnHood (the “Company”). For purposes of these Terms and Conditions, “Service” refers to the Company’s service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
+This website is operated by VpnHood (the "Company"). For purposes of these Terms and Conditions, "Service" refers to the Company’s service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
 
 - **VPNHOOD, WE, US, OUR:** VpnHood Company  
 - **CLIENT:** Your clients who connect and use your VPN service  
@@ -15,7 +15,7 @@ This website is operated by VpnHood (the “Company”). For purposes of these Terms
 - **VPNHOOD MANAGER:** The server that manages your VpnHood Servers  
 - **YOU:** refers to you, as a user of the Service  
 
-By visiting our site and/or using the Service, you agree to be bound by the following terms and conditions (“Terms of Use” or “Terms”), including those additional terms and conditions and policies referenced herein and/or available by hyperlink. These Terms of Use apply to all users of the Service, including, without limitation, users who are browsers, vendors, customers, merchants, and/or contributors of content.  
+By visiting our site and/or using the Service, you agree to be bound by the following terms and conditions ("Terms of Use" or "Terms"), including those additional terms and conditions and policies referenced herein and/or available by hyperlink. These Terms of Use apply to all users of the Service, including, without limitation, users who are browsers, vendors, customers, merchants, and/or contributors of content.  
 
 Please read these Terms of Use carefully before accessing or using the Service. By accessing or using any part of the Service, you agree to be bound by these Terms of Use. If you do not agree to all the Terms of Use, then you are not authorized to access the website or use the Service.  
 
