@@ -1,4 +1,4 @@
-﻿# VpnHood! CLIENT - Privacy Policy
+# VpnHood! CLIENT - Privacy Policy
 
 **PLEASE NOTE:** This privacy policy applies to the official "VpnHood client" and official "VpnHood Servers". If you obtain an AccessKey from a third party, you must read the third-party's privacy policy, which is beyond our control.  
 
@@ -68,6 +68,4 @@ The VpnHood client allows you to submit feedback or a log file to us to solve cl
 
 ## Changes to This Privacy Policy
 
-We reserve the right to update our Privacy Policy from time to time. Therefore, we recommend that you review this page periodically for any updates. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.  
-Te’s“t
-ن
+We reserve the right to update our Privacy Policy from time to time. Therefore, we recommend that you review this page periodically for any updates. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
