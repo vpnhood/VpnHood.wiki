@@ -8,7 +8,7 @@ If you choose to use our service, you agree to the collection and use of informa
 
 ## What VpnHood Client & Server Collect
 
-VpnHood client & VpnHood server collect anonymous analytics data, such as technical information, and send them to Google Analytics. This data is entirely anonymous and does not relate to user information or devices. An example of this data is the number of times that the app is run, acting by a menu item, operating system version, and device model information. Our open-source code ultimately shows that we don’t send any user-identifiable information anywhere.  
+VpnHood client & VpnHood server collect anonymous analytics data, such as technical information, and send them to Google Analytics. This data is entirely anonymous and does not relate to user information or devices. An example of this data is the number of times that the app is run, acting by a menu item, operating system version, and device model information. Our open-source code ultimately shows that we don't send any user-identifiable information anywhere.  
 
 ### Technical information
 
@@ -29,7 +29,7 @@ VpnHood client & VpnHood server collect anonymous analytics data, such as techni
 
 *Note:* This section is not applicable if you set up a private VpnHood server.  
 
-We really don’t know how some VPN companies claim they don’t keep any logs, and then they come up with terms of service that mention they would detect unlawful activity and suspend accounts!  
+We really don't know how some VPN companies claim they don't keep any logs, and then they come up with terms of service that mention they would detect unlawful activity and suspend accounts!  
 
 When you connect to our VpnHood server, which we operate, such as our free public servers, we collect information that your VpnHood client sends to us, referred to as Log Data. This Log Data includes technical information in the previous section, plus:  
 
@@ -41,7 +41,7 @@ When you connect to our VpnHood server, which we operate, such as our free publi
 
 You should know that we keep user activity just in the VpnHood server log files, not in our database. However, we store technical information associated with the VpnHood Client Unique Device ID and user's email (if available) in our database.  
 
-If you don’t like this policy, you need to set up your own server and install a VpnHood server on it, but we believe you will encounter the same problem with your server hosting.  
+If you don't like this policy, you need to set up your own server and install a VpnHood server on it, but we believe you will encounter the same problem with your server hosting.  
 
 ## Service Providers
 
@@ -64,7 +64,7 @@ Our Services do not address anyone under the age of 13. We do not knowingly coll
 
 ## Client Feedback & Bug Report
 
-The VpnHood client allows you to submit feedback or a log file to us to solve client technical issues. Their email field is optionally available if you would like a response from us. We also put some basic information in the client’s log file, but automatically remove sensitive client log information, such as client IP that doesn’t require debugging. Please refer to the "Technical Information" section to view the data we collect.  
+The VpnHood client allows you to submit feedback or a log file to us to solve client technical issues. Their email field is optionally available if you would like a response from us. We also put some basic information in the client's log file, but automatically remove sensitive client log information, such as client IP that doesn't require debugging. Please refer to the "Technical Information" section to view the data we collect.  
 
 ## Changes to This Privacy Policy
 

@@ -1,9 +1,9 @@
 ⚠️ **Important:** Before setting up VpnHood with a reverse proxy, check the **service policy** of your reverse proxy provider to ensure VPN traffic is allowed. For most reverse proxy plans, using them for a **small user base** (typically around 50 people or fewer) is generally acceptable.
 
 ## Why Use a Reverse Proxy?
-A reverse proxy can conceal your server’s actual IP address, thereby reducing the risk of it being blocked. However:
+A reverse proxy can conceal your server's actual IP address, thereby reducing the risk of it being blocked. However:
 - Your **domain name** can still be blocked by certain network filters.
-- If the reverse proxy’s own IP addresses are blocked, **no clients will be able to connect** to your VpnHood server.
+- If the reverse proxy's own IP addresses are blocked, **no clients will be able to connect** to your VpnHood server.
 
 ```mermaid
 ---

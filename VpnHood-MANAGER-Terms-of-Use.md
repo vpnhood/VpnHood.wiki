@@ -6,7 +6,7 @@ We have limited liability, and you are not permitted to engage in any illegal ac
 
 ## OVERVIEW
 
-This website is operated by VpnHood (the "Company"). For purposes of these Terms and Conditions, "Service" refers to the Company’s service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
+This website is operated by VpnHood (the "Company"). For purposes of these Terms and Conditions, "Service" refers to the Company's service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
 
 - **VPNHOOD, WE, US, OUR:** VpnHood Company  
 - **CLIENT:** Your clients who connect and use your VPN service  
@@ -96,7 +96,7 @@ The Company does not guarantee, represent, or warrant that your use of the Servi
 
 We do not warrant that the results that may be obtained from the use of the Service will be accurate or reliable.  
 
-You agree that, from time to time, we may remove the Service for indefinite periods or cancel the Service at any time, without notice to you. In addition, you understand that the Service may be interrupted or permanently unavailable if the Service violates VpnHood’s Terms of Service or Privacy Policy.  
+You agree that, from time to time, we may remove the Service for indefinite periods or cancel the Service at any time, without notice to you. In addition, you understand that the Service may be interrupted or permanently unavailable if the Service violates VpnHood's Terms of Service or Privacy Policy.  
 
 You expressly agree that your use of, or inability to use, the Service is at your sole risk. The Service and all products and services delivered to you through the Service are (except as expressly stated by us) provided 'as is' and 'as available for your use, without any representation, warranties, or conditions of any kind, either express or implied, including all implied warranties or conditions of merchantability, merchantable quality, fitness for a particular purpose, durability, title, and non-infringement, in each case to the extent permitted by applicable law.  
 
@@ -106,7 +106,7 @@ Because some states or jurisdictions do not allow the exclusion or the limitatio
 
 ## INDEMNIFICATION
 
-You agree to indemnify, defend and hold harmless the Company and our parent, subsidiaries, affiliates, partners, officers, directors, agents, contractors, licensors, service providers, subcontractors, suppliers, interns, and employees, harmless from any claim or demand, including attorneys’ fees, made by any third party due to or arising out of your breach of these Terms of Use or the documents they incorporate by reference or your violation of any applicable law or the rights of a third-party.  
+You agree to indemnify, defend and hold harmless the Company and our parent, subsidiaries, affiliates, partners, officers, directors, agents, contractors, licensors, service providers, subcontractors, suppliers, interns, and employees, harmless from any claim or demand, including attorneys' fees, made by any third party due to or arising out of your breach of these Terms of Use or the documents they incorporate by reference or your violation of any applicable law or the rights of a third-party.  
 
 ## SEVERABILITY
 
@@ -133,18 +133,18 @@ In no event shall any ambiguities in the interpretation of these Terms of Use be
 These Terms of Use and any separate agreements whereby we provide you Services shall be governed by and construed in accordance with the laws of the state of CA.  
 
 
-## YOUR CLIENT’S PRIVACY POLICY
+## YOUR CLIENT'S PRIVACY POLICY
 
-We store some information about your clients. Also, you can configure your VpnHood server or VpnHood MANAGER project to store some information about your clients. Please make sure you read our privacy policy. You are responsible for your client’s privacy policy.  
+We store some information about your clients. Also, you can configure your VpnHood server or VpnHood MANAGER project to store some information about your clients. Please make sure you read our privacy policy. You are responsible for your client's privacy policy.  
 
 
 ## YOUR VPNHOOD SERVER
 
-You can install a VpnHood server on your server and manage it via VpnHood MANAGER. We don’t care what you do in your VpnHood server if you don’t buy it from us.  
+You can install a VpnHood server on your server and manage it via VpnHood MANAGER. We don't care what you do in your VpnHood server if you don't buy it from us.  
 
 
 ## OUR VPNHOOD SERVER
 
-If you purchase a VpnHood server from us, please note that you are responsible for any illegal activity your users may engage in over your VPN. We don’t know what other VPN companies do, but you may need to enable at least Local Port tracking on the VpnHood server you buy, so if you receive a Notice of Claimed Infringement, you can notice or close your user account.  
+If you purchase a VpnHood server from us, please note that you are responsible for any illegal activity your users may engage in over your VPN. We don't know what other VPN companies do, but you may need to enable at least Local Port tracking on the VpnHood server you buy, so if you receive a Notice of Claimed Infringement, you can notice or close your user account.  
 
 If someone reports an abuse case regarding your VpnHood server IP, we will forward this report to you and give you 24 hours to solve the problem (according to the country where your VpnHood server is hosted). If you block the user concerned and inform us, we will notify the complainant and close the ticket. If you do not respond within those 24 hours, we reserve the right to suspend the VpnHood server until you inform us that the problem is resolved. You must know that if we do not do that, the hosting of the VpnHood Server will do.  

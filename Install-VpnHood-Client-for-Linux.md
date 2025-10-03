@@ -20,7 +20,7 @@ sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood/releases/latest
 * Runs the installer as **root** to set up the VpnHood Client and required components.
 * Prints a **local URL** for the browser-based interface when installation completes.
 
-> ℹ️ The command uses `wget`. If your system doesn’t have it, install it via your distro’s package manager (e.g., `apt`, `dnf`, `pacman`).
+> ℹ️ The command uses `wget`. If your system doesn't have it, install it via your distro's package manager (e.g., `apt`, `dnf`, `pacman`).
 
 ## Using the Client (Browser UI)
 
