@@ -8,7 +8,7 @@ We have limited liability, and you are not permitted to engage in any illegal ac
 
 For purposes of these Terms and Conditions, "Service" refers to the Company's service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
 
-- **VPNHOOD, WE, US, OUR:** OmegaHood LLC Company  
+- **VPNHOOD, WE, US, OUR:** OmegaHood LLC
 - **CLIENT:** Your clients who connect and use your VPN service  
 - **VPNHOOD SERVER:** Your VPN server that your clients connect to  
 - **HOSTING:** Any hosting company that hosts your VpnHood Server
