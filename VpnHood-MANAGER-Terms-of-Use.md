@@ -140,7 +140,7 @@ We store some information about your clients. Also, you can configure your VpnHo
 
 ## YOUR VPNHOOD SERVER
 
-You can install a VpnHood server on your server and manage it via VpnHood MANAGER. We don't care what you do in your VpnHood server if you don't buy it from us.  
+You may install and operate a VpnHood server on your own infrastructure and manage it through VpnHood Manager. VpnHood assumes no responsibility or control over independently hosted servers that are not purchased or provided by us. 
 
 
 ## OUR VPNHOOD SERVER
