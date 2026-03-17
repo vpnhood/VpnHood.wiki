@@ -7,7 +7,7 @@ Welcome to the VpnHood wiki!
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
 * [Can a VPN server monitor or change my internet traffic?](Can-a-VPN-server-monitor-or-change-my-internet-traffic)
 * [VpnHood Cloak Mode](VpnHood-Cloak-Mode)
-* [VpnHood Proxy Mode (SOCKS/HTTP Bridge)](VpnHood-Proxy-Mode)
+* [VpnHood Proxy Mode (SOCKS/HTTP Bridge)](VpnHood-Proxy-Mode-(SOCKS-HTTP-Bridge))
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 * [Legal](Legal)
 
