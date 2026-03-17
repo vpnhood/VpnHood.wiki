@@ -7,6 +7,7 @@ Use Proxy Mode if:
 * Your network **requires a proxy** (office, school, hotel, ISP restrictions)
 * Direct VPN connection **fails or is blocked**
 * You can access the internet only through **SOCKS or HTTP proxy settings**
+* You want to easily create a relay node to leverage alternative networks (e.g., satellite, Starlink, remote locations)
 
 Do NOT rely on Proxy Mode if:
 
