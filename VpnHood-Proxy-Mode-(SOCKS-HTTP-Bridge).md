@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/b6ba2259-a976-4256-8a82-7b37f8024129" width="300">
 
-# Quick Usage (When Should I Use This?)
+## Quick Usage (When Should I Use This?)
 
 Use Proxy Mode if:
 
