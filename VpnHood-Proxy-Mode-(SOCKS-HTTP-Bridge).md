@@ -18,6 +18,9 @@ In simple terms:
 
 > Proxy Mode helps VpnHood connect **through a proxy when direct access is not allowed**.
 
+> To find some free proxy server lists, click [here](https://raw.githubusercontent.com/proxifly/free-proxy-list/refs/heads/main/proxies/all/data.txt).
+> Please note that free proxy servers may be slow and unreliable. VpnHood! does not offer any proxy server.
+
 ## Overview
 
 VpnHood supports an optional **proxy transport layer** between the client and the VpnHood server. Instead of connecting directly, the client routes traffic through one or more **standard proxies (SOCKS4/5, HTTP, HTTPS)** to reach the VPN server.
