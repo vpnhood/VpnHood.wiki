@@ -28,9 +28,9 @@ VpnHood supports an optional **proxy transport layer** between the client and th
 
 This mode is designed for **restricted networks** (corporate, campus, ISP filtering) where direct connections are blocked but proxy access is allowed.
 
-## Architecture
+<img src="https://github.com/user-attachments/assets/fc74c43d-0134-48e3-bfec-678245084b43" height="500"/>
 
-<img src="[https://github.com/user-attachments/assets/b6ba2259-a976-4256-8a82-7b37f8024129](https://github.com/user-attachments/assets/b6ba2259-a976-4256-8a82-7b37f8024129)" width="300">
+## Architecture
 
 ```
 VpnHood Client
