@@ -18,8 +18,9 @@ In simple terms:
 
 > Proxy Mode helps VpnHood connect **through a proxy when direct access is not allowed**.
 
-> To find some free proxy server lists, click [here](https://raw.githubusercontent.com/proxifly/free-proxy-list/refs/heads/main/proxies/all/data.txt).
-> Please note that free proxy servers may be slow and unreliable. VpnHood! does not offer any proxy server.
+> **Note**: VpnHood does not provide proxy servers. Please be aware that third-party free proxies are often unreliable and may significantly impact connection speeds.
+
+> To find some free proxy server lists, click [here](https://raw.githubusercontent.com/proxifly/free-proxy-list/refs/heads/main/proxies/all/data.txt). This proxy list is maintained and updated by [proxifly](https://github.com/proxifly/free-proxy-list).
 
 ## Overview
 
