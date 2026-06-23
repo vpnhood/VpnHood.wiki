@@ -11,9 +11,7 @@ Welcome to the VpnHood wiki!
 * [Legal](Legal)
 
 # How to
-* [Run VpnHood! SERVER on Windows](How-to-run-VpnHood-Server-on-Windows)
-* [Run VpnHood! SERVER on Linux](How-to-run-VpnHood-Server-on-Linux)
-* [Run VpnHood! SERVER on Linux using Docker](How-to-run-VpnHood-Server-on-Linux-using-docker)
+* [Install VpnHood! SERVER](Install-VpnHood-Server)
 * [Uninstall VpnHood! SERVER from Linux](How-to-uninstall-VpnHood-Server-from-Linux)
 * [Uninstall VpnHood! SERVER from Windows](How-to-uninstall-VpnHood-Server-from-Windows)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
@@ -31,6 +29,7 @@ Welcome to the VpnHood wiki!
 * [VpnHood Server Configuration](VpnHood-Server-Configuration)
 
 # FAQ
+* [How do I get a key to connect to a server?](How-do-I-get-a-key-to-connect-to-a-server)
 * [Why VpnHood redact Destination IPs?](Why-does-VpnHood-redact-Destination-IPs)
 * [How Google detects my location when I use a VPN?](How-Google-detects-my-location-when-I-use-a-VPN)
 * [How to send the VpnHood Client diagnosis report?](How-to-send-the-VpnHood-Client-diagnosis-report)
