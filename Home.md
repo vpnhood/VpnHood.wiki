@@ -7,6 +7,7 @@ Welcome to the VpnHood wiki!
 * [Can a network provider block VpnHood?](Can-a-network-provider-block-VpnHood)
 * [Can a VPN server monitor or change my internet traffic?](Can-a-VPN-server-monitor-or-change-my-internet-traffic)
 * [VpnHood Cloak Mode](VpnHood-Cloak-Mode)
+* [VpnHood Proxy Mode (SOCKS/HTTP Bridge)](VpnHood-Proxy-Mode-(SOCKS-HTTP-Bridge))
 * [Changelog](https://github.com/vpnhood/VpnHood/blob/main/CHANGELOG.md)
 * [Legal](Legal)
 
@@ -16,6 +17,7 @@ Welcome to the VpnHood wiki!
 * [Uninstall VpnHood! SERVER from Windows](How-to-uninstall-VpnHood-Server-from-Windows)
 * [Change VpnHood Server IP address in Access Key](How-to-change-VpnHood-ServerIp-in-access-key)
 * [How to Configure VpnHood Server Using a Reverse Proxy such as Cloudflare](How-to-Configure-VpnHood-Using-a-Reverse-Proxy-such-as-Cloudflare)
+* 
 
 # Developing
 * [Create a simple VPN Client for Windows](Create-a-simple-VPN-Client-for-Windows)

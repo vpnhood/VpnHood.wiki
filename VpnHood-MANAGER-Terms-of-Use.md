@@ -2,15 +2,15 @@
 
 ## SUMMARY (SIMPLIFIED)
 
-We have limited liability, and you are not permitted to engage in any illegal activity, as per the country that hosts our VpnHood Server. You are responsible for any unlawful activity by your clients. We reserve the right to suspend our service at any time. Please read these Terms of Use carefully.
+We have limited liability, and you are not permitted to engage in any illegal activity, as per the country that hosts our VpnHood Server. We want you to know that you are responsible for any unlawful activity by your clients. We reserve the right to suspend our service at any time. Please read these Terms of Use carefully.
 
 ## OVERVIEW
 
-This website is operated by VpnHood (the "Company"). For purposes of these Terms and Conditions, "Service" refers to the Company's service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
+For purposes of these Terms and Conditions, "Service" refers to the Company's service, which can be accessed via our website at [https://www.vpnhood.com](https://www.vpnhood.com) or through our mobile application.  
 
-- **VPNHOOD, WE, US, OUR:** VpnHood Company  
+- **VPNHOOD, WE, US, OUR:** OmegaHood LLC
 - **CLIENT:** Your clients who connect and use your VPN service  
-- **VPNHOOD SERVER:** Your VPN server that your clients connect to it  
+- **VPNHOOD SERVER:** Your VPN server that your clients connect to  
 - **HOSTING:** Any hosting company that hosts your VpnHood Server
 - **VPNHOOD MANAGER:** The server that manages your VpnHood Servers  
 - **YOU:** refers to you, as a user of the Service  
@@ -140,7 +140,7 @@ We store some information about your clients. Also, you can configure your VpnHo
 
 ## YOUR VPNHOOD SERVER
 
-You can install a VpnHood server on your server and manage it via VpnHood MANAGER. We don't care what you do in your VpnHood server if you don't buy it from us.  
+You may install and operate a VpnHood server on your own infrastructure and manage it through VpnHood Manager. VpnHood assumes no responsibility or control over independently hosted servers that are not purchased or provided by us. 
 
 
 ## OUR VPNHOOD SERVER

@@ -1,16 +1,16 @@
 Running the VpnHood Server is so easy! You don't need administrator access or to configure anything like NAT or routes. However, this installation requires you to be an admin; otherwise, you need to download and extract the binary.
 
-* Only x64 is supported for other windows. You need to compile it as a portable version.
-* Your server must have internet access, and the listening port should be open on the server Firewall
-* You don't need a Windows Server, you can run the VpnHood server on any Windows such as Windows 10 or Windows Servers 2016+
+* Only x64 is supported for other Windows. Please compile it as a portable version.
+* Your server must have internet access, and the listening port should be open on the server's firewall
+* You don't need a Windows Server; you can run the VpnHood server on any Windows, such as Windows 11 or Windows Server 2016+
 
-**Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. See [VpnHood Access Server](VpnHood-Access-Server).
+**Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. See [VpnHood! MANAGER](https://github.com/vpnhood/VpnHood/wiki/VpnHood-Manager).
 
 **Note**: Use **Powershell** to run the following command as **Administrator**.
 
 ## installation
 ```powershell
-[Net.ServicePointManager]::SecurityProtocol = "Tls,Tls11,Tls12"; iwr("https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-win-x64.ps1")|iex;
+[Net.ServicePointManager]::SecurityProtocol = "Tls,Tls11,Tls12"; iwr("https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-win-x64.ps1") -UseBasicParsing | iex;
 ```
 
 ## Generating an AccessKey
