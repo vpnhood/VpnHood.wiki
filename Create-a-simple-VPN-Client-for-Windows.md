@@ -1,7 +1,7 @@
 You can establish a VpnHood client connection with a few lines of code.
 For more information check [samples](https://github.com/vpnhood/VpnHood/tree/main/Samples).
 
-Please note it is the simplest VpnHood client connection. If you build a VPN application, you can use other NuGet packages. For more information, check [VpnHood NuGet Packages](VpnHood-NuGet-Packages).
+Please note it is the simplest VpnHood client connection. If you build a VPN application, you can use other NuGet packages. For more information, check [VpnHood NuGet Packages](Vpnhood-NuGet-Packages).
 
 :point_right: Make sure you run your Visual Studio or Developing Environment as an **Administrator Account**.
 
