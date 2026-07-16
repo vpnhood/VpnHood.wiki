@@ -2,7 +2,7 @@ This installation required root access. If you don't have root access, check the
 <br/>
 [How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)
 
-**Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. See [VpnHood! MANAGER](VpnHood-Access-Server).
+**Note**: You can also use **VpnHood Access Server** to install and manage your server with a UI. See [VpnHood! MANAGER](VpnHood-Manager).
 
 ## Run the following Bash command (x64 & arm64)
 ```
@@ -15,7 +15,7 @@ sudo /opt/VpnHoodServer/vhserver gen
 ```
 
 ## Start / Stop by Service
-You can start / stop the VpnHoodServer if you choose "Auto Start" in the installation script.
+You can start / stop the VpnHoodServer by choosing "Auto Start" in the installation script.
 
 ```
 sudo systemctl stop VpnHoodServer
@@ -28,4 +28,4 @@ sudo /opt/VpnHoodServer/vhserver stop
 sudo /opt/VpnHoodServer/vhserver start
 ```
 ## Configuration
-VpnHood Server runs on port 443 (HTTPS) by default without any configuration. For more information check [VpnHood Server Configuration](VpnHood-Server-Configuration).
+VpnHood Server runs on port 443 (HTTPS) by default, with no configuration. For more information, check [VpnHood Server Configuration](VpnHood-Server-Configuration).
