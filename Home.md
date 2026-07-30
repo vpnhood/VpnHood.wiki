@@ -34,6 +34,7 @@ Welcome to the VpnHood wiki!
 * [How do I get a key to connect to a server?](How-do-I-get-a-key-to-connect-to-a-server)
 * [Why VpnHood redact Destination IPs?](Why-does-VpnHood-redact-Destination-IPs)
 * [How Google detects my location when I use a VPN?](How-Google-detects-my-location-when-I-use-a-VPN)
+* [Why can websites see my IP address through WebRTC?](Why-can-websites-see-my-IP-address-through-WebRTC)
 * [How to send the VpnHood Client diagnosis report?](How-to-send-the-VpnHood-Client-diagnosis-report)
 * [When to Block QUIC?](Block-QUIC)
 
