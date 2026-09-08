@@ -3,7 +3,7 @@
 
 ➡️ Server Keys: The VpnHood! CLIENT does not have a built-in server key; you need to add one to connect.
 
-➡️ Requirements: Android 7.0 (Marshmallow) or upper. Update Android System WebView if you see a blank white screen.
+➡️ Requirements: Android 7.0 (Nougat) or upper. Update Android System WebView if you see a blank white screen.
 
 ➡️ Apple devices: iOS or iPadOS 18.0 or upper (iPhone and iPad).
 
