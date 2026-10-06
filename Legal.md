@@ -1,8 +1,10 @@
 
 # Privacy Policy
-* [VpnHood! CLIENT - Privacy-Policy](https://github.com/vpnhood/VpnHood/blob/develop/docs/legal/end-user/vpnhood-client-privacy-policy.md)
-* [VpnHood! CONNECT - Privacy-Policy](https://github.com/vpnhood/VpnHood/blob/develop/docs/legal/end-user/vpnhood-connect-privacy-policy.md)
-* [VpnHood! MANAGER - Privacy-Policy](VpnHood-MANAGER-Privacy-Policy)
+* [VpnHood! CLIENT - Privacy Policy](https://www.vpnhood.com/vpnhood-client-privacy-policy/)
+* [VpnHood! CONNECT - Privacy Policy](https://www.vpnhood.com/vpnhood-connect-privacy-policy/)
+* [VpnHood! MANAGER - Privacy Policy](https://www.vpnhood.com/vpnhood-manager-privacy-policy/)
 
 # Terms of Use
-* [VpnHood! MANAGER - Terms-of-Use](VpnHood-MANAGER-Terms-of-Use)
+* [VpnHood! CLIENT - Terms of Use](https://www.vpnhood.com/legal/vpnhood-client-terms-of-use/)
+* [VpnHood! CONNECT - Terms of Use](https://www.vpnhood.com/legal/vpnhood-connect-terms-of-use/)
+* [VpnHood! MANAGER - Terms of Use](https://www.vpnhood.com/legal/vpnhood-manager-terms-of-use/)
