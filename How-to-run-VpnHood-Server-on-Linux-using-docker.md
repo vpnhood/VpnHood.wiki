@@ -1,13 +1,13 @@
 # Automatic Installation on Linux
-To install VpnHoodServer by docker, you can run the following command. It installs VpnHoodServer and Updater on your docker.
+To install VpnHoodServer by docker, you can run the following command. It installs VpnHoodServer on your docker; the server updates itself.
 
 ```sh
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer.docker.sh)"
 ```
 
-You can use the following command to generate an AccessKey if you don't use VpnHood! MANAGER:
+You can use the following command to generate an AccessKey if you don't use VpnHood! MANAGER. It runs in the server's own container, so it reads the server's settings:
 ```sh
-docker run -v "/opt/VpnHoodServer/storage:/app/storage" "vpnhood/vpnhoodserver" gen
+docker exec VpnHoodServer /app/vhsupervisor gen
 ```
 
 To configure VpnHood, you can put the configuration files in "/opt/VpnHoodServer".
