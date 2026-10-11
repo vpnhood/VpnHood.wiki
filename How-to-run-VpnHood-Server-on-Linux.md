@@ -15,7 +15,7 @@ sudo /opt/VpnHoodServer/vhserver gen
 ```
 
 ## Start / Stop by Service
-You can start / stop the VpnHoodServer by choosing "Auto Start" in the installation script.
+When the installation script asks "Start the server at boot (Y/n)?", press Enter: the server then runs as the VpnHoodServer service.
 
 ```
 sudo systemctl stop VpnHoodServer

@@ -1,8 +1,15 @@
-VpnHood Auto-Update is crucial to maintaining your server. However, we are very sorry for any inconvenience the auto-updates may cause, and we understand your concern about potential failures resulting from these updates. If you wish to disable automatic updates, you can do so by stopping the VpnHoodUpdater service with the following command:
+VpnHood Auto-Update is crucial to maintaining your server. However, we are very sorry for any inconvenience the auto-updates may cause, and we understand your concern about potential failures resulting from these updates. If you wish to disable automatic updates, run the installation command again, on Linux or Windows, and answer `n` to this question:
 
-Run the following command after installing or updating VpnHood servers
+```
+Keep the server up to date by itself (Y/n)?
+```
+
+The installer keeps your answer: the server stays on its version until you run the installation command yourself, and pressing Enter there keeps automatic updates off.
+
+In a script, add `-noautoupdate` to the Linux installation command instead:
+
 ```sh
-sudo systemctl stop VpnHoodUpdater
+sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-linux.sh) -q -noautoupdate"
 ```
 
 ⚠️ It is essential to consider the implications of disabling automatic updates, as this may lead to various issues due to insufficient resources for maintaining long-term backward compatibility. We believe that it will result in increased service downtime for your clients.
