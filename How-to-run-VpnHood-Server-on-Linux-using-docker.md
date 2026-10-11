@@ -1,43 +1,93 @@
-# Automatic Installation on Linux
-To install VpnHoodServer by docker, you can run the following command. It installs VpnHoodServer on your docker; the server updates itself.
+VpnHood Server runs in Docker as a single container, from the image `vpnhood/vpnhoodserver`. It keeps itself up to date: it checks for a new release when it starts and every 12 hours, and installs it inside the container. Its settings, certificates and tokens are in its storage folder, `/app/storage` in the container.
+
+In Docker, the server serves its clients through its proxy only, without the TUN adapter it uses when installed directly on Linux: a container has no TUN device, and the server's log says so when it starts. For the full server, see [How to run VpnHood Server on Linux](How-to-run-VpnHood-Server-on-Linux).
+
+## Install on your server
+Run the following command as root (x64 & arm64):
 
 ```sh
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer.docker.sh)"
 ```
 
-You can use the following command to generate an AccessKey if you don't use VpnHood! MANAGER. It runs in the server's own container, so it reads the server's settings:
+The script asks whether to install Docker. On Ubuntu, Debian and the distributions built on them, it can install Docker and its compose plugin for you; elsewhere, install them first. It saves the compose file as `VpnHoodServer.docker.yml` in the folder you run it from, then starts the server in the container `VpnHoodServer`, on the host's network, with its storage in `/opt/VpnHoodServer/storage`.
+
+The server listens on TCP port 443. If a firewall runs on the machine, allow that port.
+
+### Generate an access key
+If you don't use VpnHood! MANAGER, generate an access key with the following command. It runs in the server's container, so it reads the server's settings:
+
 ```sh
 docker exec VpnHoodServer /app/vhsupervisor gen
 ```
 
-To configure VpnHood, you can put the configuration files in "/opt/VpnHoodServer".
+### Configure the server
+Put `appsettings.json` in `/opt/VpnHoodServer/storage`, then restart the server:
 
-## Manage by VpnHood! MANAGER
-You can run **VpnHoodServer** as a stand-alone server. However, to take advantage of advanced enterprise features and manage your server through **VpnHood! MANAGER**, follow these steps:
+```sh
+docker restart VpnHoodServer
+```
+
+For the settings, see [VpnHood Server Configuration](VpnHood-Server-Configuration).
+
+### Manage it with VpnHood! MANAGER
+You can run the server on its own. To manage it with **VpnHood! MANAGER** and use its enterprise features, follow these steps:
 
 1. Log in to [VpnHood! MANAGER](https://console.vpnhood.com)
 1. Go to Servers => Add Server
 1. Select "Install Manually by configuring appsettings"
-1. Download AppSetting and copy it to "/opt/VpnHoodServer/storage" of your Docker server
+1. Download the AppSettings, copy the file to `/opt/VpnHoodServer/storage` on your server, and restart the server: `docker restart VpnHoodServer`
 
+### An install with a VpnHoodUpdater container
+Earlier versions of the install command also started a container named `VpnHoodUpdater`, which could not update the server. If `docker ps -a` lists it, run the install command once more: it takes the new image and removes `VpnHoodUpdater`. Your settings and tokens stay in `/opt/VpnHoodServer/storage`.
 
-# Manual Installation
+## Updates
+* The server checks for a new release when it starts and every 12 hours, installs it in the container, and restarts into it.
+* With each release, it also updates the system libraries it runs on in the container, such as OpenSSL and the root certificates.
+* To keep the server on its version, set the environment variable `VH_AUTO_UPDATE=0` on its container. In the compose file, add it under the service's `environment:`.
+* A release that needs a newer image is not installed, and the server's log says "Pull the latest image!". Run the install command again; for a container you created yourself, pull the image and create the container again.
+* An update stays in its container: a container created again starts from its image's version, and updates itself again.
 
-You can install VpnHood Server Docker Image manually from the Docker Hub by the following command, but in this case, you need to
-* Understand how to use Docker 
-* Create a Docker volume for the storage folder or mount it in your OS file system to put the VpnHood Server config there.
+## Docker-only services
+Some services run containers but give you no server of your own. VpnHood Server runs on such a service when:
 
-VpnHoodServer storage in docker is "/app/storage".
+1. **The service passes TCP to the container as it is.** Clients reach the server on TCP port 443, with the server's own TLS. A service that routes only HTTP or HTTPS, ending the TLS at its own front end, can't carry it.
+1. **The server can write `/app/storage`.** It keeps its id and state there, even when VpnHood! MANAGER manages it. A persistent volume at `/app/storage` keeps them across restarts. With a read-only root filesystem, mount a writable volume there: the server then runs but can't update itself, and its log says why.
+1. **Without a persistent volume, VpnHood! MANAGER manages the server.** The server's own tokens, made with `gen`, are kept in its storage and would be lost at each restart.
 
-Pulling the image:
+### Settings in an environment variable
+Where there is no file to edit, put the settings in the environment variable `VH_APPSETTINGS`: the content of an `appsettings.json`, such as the AppSettings VpnHood! MANAGER gives you. It replaces any `appsettings.json` in the storage. Keep in mind:
+
+* The settings hold secrets, and anyone who can inspect the container, with `docker inspect` for example, can read them.
+* In a compose file, write each `$` as `$$`.
+* If the value is not valid, the server does not start: it tries again every 10 seconds, and `docker logs` shows why.
+
+Run `gen` and the other commands with `docker exec`, as above, so that they read the same settings.
+
+### Ports and addresses
+If clients reach the container at another IP address or port than the one the server listens on, set the address that access keys give them: [How to change VpnHood ServerIp in access key](How-to-change-VpnHood-ServerIp-in-access-key).
+
+UDP and QUIC are off by default. To use them, the service must pass UDP too, and the server must listen on the same port numbers that the service publishes: the server tells its clients its own port numbers.
+
+## Install by hand
+To create the container yourself:
+
 ```sh
 docker pull vpnhood/vpnhoodserver:latest
+docker run -d --name VpnHoodServer --network host --restart always --stop-timeout 30 \
+  --log-opt max-size=10m --log-opt max-file=3 \
+  --volume /opt/VpnHoodServer/storage:/app/storage \
+  vpnhood/vpnhoodserver:latest
 ```
 
-Creating the container:
+This uses the same storage folder as the install command, `/opt/VpnHoodServer/storage`. A container created from an earlier version of this page mounts `/opt/VpnHoodServer` itself: keep that mount when you create it again, or the server won't find its settings and tokens.
+
+To take a newer image, pull it, remove the container with `docker rm -f VpnHoodServer`, and run the same `docker run` again.
+
+👉 **Note:** Where host networking is not available, such as on Docker Desktop, publish the server's port instead: replace `--network host` with `-p 443:443`.
+
+## Remove the server
 ```sh
-docker run --network host --volume /opt/VpnHoodServer:/app/storage --name MyVpnHoodServer -d vpnhood/vpnhoodserver
+docker rm -f VpnHoodServer
 ```
 
-👉 **Note:** "host network mode," is not supported on Docker Desktop for Mac, Docker Desktop for Windows, or Docker EE for Windows Server. So, If you install it using a bridge network, you need to configure the UDP and TCP port mapping.
-[More Info about host NetWorking](https://docs.docker.com/network/host/).
+Remove `VpnHoodUpdater` the same way if an earlier install created it. Your settings and tokens stay in `/opt/VpnHoodServer/storage` for a later install; delete that folder to remove them too.

@@ -12,6 +12,8 @@ In a script, add `-noautoupdate` to the Linux installation command instead:
 sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Server/releases/latest/download/VpnHoodServer-linux.sh) -q -noautoupdate"
 ```
 
+For the Docker server, set the environment variable `VH_AUTO_UPDATE=0` on its container instead: see [How to run VpnHood Server on Linux using Docker](How-to-run-VpnHood-Server-on-Linux-using-docker#updates).
+
 ⚠️ It is essential to consider the implications of disabling automatic updates, as this may lead to various issues due to insufficient resources for maintaining long-term backward compatibility. We believe that it will result in increased service downtime for your clients.
 
 Here are some key points to consider:
