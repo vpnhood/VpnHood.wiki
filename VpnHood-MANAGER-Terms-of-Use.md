@@ -2,4 +2,4 @@
 
 This page has moved to:
 
-https://www.vpnhood.com/legal/vpnhood-manager-terms-of-use/
+https://www.vpnhood.com/legal/vpnhood-manager/terms-of-use/

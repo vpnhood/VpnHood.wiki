@@ -2,4 +2,4 @@
 
 This page has moved to:
 
-https://www.vpnhood.com/vpnhood-client-privacy-policy/
+https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
