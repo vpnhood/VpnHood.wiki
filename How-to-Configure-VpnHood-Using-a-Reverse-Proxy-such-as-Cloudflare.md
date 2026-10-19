@@ -1,39 +1,13 @@
 ⚠️ **Important:** Before setting up VpnHood with a reverse proxy, check the **service policy** of your reverse proxy provider to ensure VPN traffic is allowed. For most reverse proxy plans, using them for a **small user base** (typically around 50 people or fewer) is generally acceptable.
 
 ## Why Use a Reverse Proxy?
-A network that blocks your server's IP address cannot stop apps that do not connect to it. Behind a reverse proxy, apps connect to the proxy, and the proxy passes the connection on to your server. However:
+A network that blocks your server's IP address cannot stop apps that do not connect to it. Behind a reverse proxy such as Cloudflare, apps look up your domain, connect to the proxy, and the proxy passes the connection on to your server. VpnHood! CLIENT carries its traffic over WebSocket, so any reverse proxy that passes WebSocket on, and reaches your server over TLS, can carry it. However:
 - Your **domain name** can still be blocked by certain network filters, and apps look it up through the network's DNS before they connect. If the network blocks or falsifies the answer, apps fall back to the IP addresses in their key, so a key that carries only the domain cannot connect.
 - If the reverse proxy's own IP addresses are blocked, **no clients will be able to connect** through it.
+- Connections through the proxy use **TCP only**: your server does not offer its UDP and QUIC ports to apps that come through it.
+- The proxy **decrypts the connection** and encrypts it again toward your server, as it does for any website it serves. So it sees what is inside the tunnel, just as your server does: where your users connect, and anything they send unencrypted (their HTTPS stays encrypted). Use a proxy you trust.
 
-## Two Kinds of Reverse Proxy
-- **A proxy that decrypts the connection**, such as **Cloudflare**, reads it and encrypts it again toward your server. It needs no machine of your own, and its addresses serve many other sites, which makes them costly to block. But it **sees what is inside the tunnel**, just as your server does: where your users connect, and anything they send unencrypted (their HTTPS stays encrypted). VpnHood! CLIENT carries its traffic over WebSocket, which such a proxy must pass on, and connections through it use **TCP only**: the server does not offer its UDP and QUIC ports to apps that come through it. Steps 1 to 3 below set it up.
-- **A TCP pass-through proxy**, such as nginx or HAProxy forwarding TCP on a machine of your own, passes the encrypted connection on **untouched**: it sees no more than any network on the way, the addresses and the name your server's certificate carries. It needs **no domain**, but its own address is one more to keep unblocked, and your server sees every user as coming from it. See [TCP Pass-Through Proxy](#tcp-pass-through-proxy) below.
-
-```mermaid
----
-title: VpnHood! Topology with Reverse Proxy
----
-
-%%{
-init: {
-  'themeVariables': {
-    'edgeLabelBackground':'transparent',
-    'fontSize': '12px'
-  }
-}}%%
-
-
-flowchart LR
-    A[VpnHood! Client] <-->|Your Domain<br/>Reverse Proxy IPs| B[Reverse Proxy]
-    B <-->|Your Domain<br/>VpnHood Server IP| C[VpnHood! SERVER]
-    C <-->|Service<br/>Host IPs| D((Internet))
-
-    %% Box Colors
-    style A fill:lightgreen,stroke:green,stroke-width:1px,color:black
-    style B fill:lightcoral,stroke:red,stroke-width:1px,color:black
-    style C fill:khaki,stroke:goldenrod,stroke-width:1px,color:black
-    style D fill:lightblue,stroke:blue,stroke-width:1px,color:black
-```
+![Your users' apps reach a reverse proxy such as Cloudflare through your domain, app.example.com, and the proxy passes the connection on to your server. The direct route to your server's IP address, 203.0.113.10, is blocked.](https://github.com/vpnhood/VpnHood/wiki/images/reverse-proxy.webp)
 
 ## 1. Get a Domain and a Trusted Certificate
 You need a domain (or a subdomain) whose DNS is at your reverse proxy, and your server must use a certificate for it from a certificate authority: apps look the domain up only if their key carries it as a trusted name. Do this while the domain's DNS record still points **straight at the server** (**DNS only** in Cloudflare).
@@ -67,26 +41,6 @@ You need a domain (or a subdomain) whose DNS is at your reverse proxy, and your 
 **On a standalone server**
 - A standalone server always puts its own addresses in its keys, beside the domain, so apps use them and the proxy alike. The proxy keeps your users connected when an address is blocked, but anyone holding a key can read the address.
 
-✅ After these steps, your VpnHood server will be accessible via the reverse proxy, offering improved privacy and protection from direct server exposure.
+✅ After these steps, apps reach your VpnHood server through the reverse proxy, even where its IP address is blocked.
 
 ℹ️ **Note:** If your DNS record is set to **Proxied** in the reverse proxy service, apps that look up your domain reach the proxy, and your server IP stays out of DNS. If you set the record back to **DNS only**, apps that look up the domain connect directly to your server without using the reverse proxy.
-
-## TCP Pass-Through Proxy
-A TCP pass-through proxy forwards the encrypted connection untouched, so it cannot see inside the tunnel, and it needs no domain: apps check your server's own certificate through it, as they would without it.
-
-1. Run the proxy on a machine your users can reach, and have it forward TCP port **443** to your server's connection IP. With nginx, for example, that takes its `stream` module, which some distributions ship as a package of its own. In `/etc/nginx/nginx.conf`, beside the `http` block (with your server's connection IP in place of `203.0.113.10`):
-   ```nginx
-   stream {
-       server {
-           listen 443;
-           proxy_pass 203.0.113.10:443;
-       }
-   }
-   ```
-   Then reload nginx with `sudo systemctl reload nginx`.
-1. Put the proxy's address in the keys in place of the server's:
-   - **On a managed server (VpnHood! MANAGER):** turn **Automatic Configuration** off, add the proxy's IP as an access point with **Mode** **PublicInToken** and **Listen** **No**, and set the server's own addresses to **Private**, leaving **Listen** at **Yes**.
-   - **On a standalone server:** put the proxy's address in `PublicEndPoints`, such as `["192.0.2.30:443"]`, and keep the server listening on its own address in `TcpEndPoints`.
-1. Apps holding an older key get the new one the next time they connect, so keep the server answering on its own address until they have.
-
-ℹ️ **Note:** Your server sees every user as coming from the proxy's address. Apps use TCP by default; if your users switch to UDP or QUIC, forward those ports as well.
