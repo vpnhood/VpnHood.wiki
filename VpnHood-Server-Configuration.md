@@ -4,7 +4,9 @@ Configure the server by putting **"appsettings.json"** in the VpnHood server's s
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
 
-The default value below will be used if no "appsettings.json" file is found.
+The server reads the first of these files it finds and uses it whole: **storage/appsettings.json**, otherwise the **appsettings.json** installed next to the server. The installed file sets `"AddListenerIpsToNetwork": "*"`; keep it in yours on Linux.
+
+The sample below shows each setting with its default value. Copy only the settings you change, and use real values: an address the server cannot read, such as a placeholder, stops it from loading the file.
 
 **appsettings.json**
 ```json
@@ -12,13 +14,13 @@ The default value below will be used if no "appsettings.json" file is found.
   "LogLevel": "Information",
   "HttpAccessManager": null,
   "FileAccessManager": {
-    "ServerTokenUrls": ["https://domain/server-token"],
+    "ServerTokenUrls": [],
     "HostPort": null,
     "IsValidHostName": false,
-    "PublicEndPoints": [ "x.x.x.x:443", "[::]:443" ],
+    "PublicEndPoints": null,
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
-    "UdpEndPoints": [ "0.0.0.0:0", "[::]:0" ],
-    "DnsServers": [ "0.0.0.0:0", "[::]" ],
+    "UdpEndPoints": null,
+    "DnsServers": null,
     "AddListenerIpsToNetwork": null,
     "SslCertificatesPassword": null,
     "ReplyAccessKey": true,
@@ -30,22 +32,22 @@ The default value below will be used if no "appsettings.json" file is found.
       "TrackDestinationPort": false
     },
     "Session": {
-      "Timeout": "01:00:00",
+      "Timeout": "00:30:00",
       "UdpTimeout": "00:01:00",
       "TcpTimeout": "00:15:00",
-      "IcmpTimeout": "00:30:00",
-      "MaxDatagramChannelCount": 8,
-      "MaxUdpClientCount": null,
-      "MaxIcmpClientCount": null,
-      "TcpKernelBufferSize": {"Send": 0, "Receive": 0},
-      "StreamProxyBufferSize": {"Send": 0, "Receive": 0},
-      "UdpProxyBufferSize": {"Send": 0, "Receive": 0},
-      "UdpChannelBufferSize": {"Send": 0, "Receive": 0}
+      "IcmpTimeout": "00:00:30",
+      "MaxPacketChannelCount": 8,
+      "MaxUdpClientCount": 500,
+      "MaxIcmpClientCount": 20,
+      "TcpKernelBufferSize": null,
+      "StreamProxyBufferSize": null,
+      "UdpProxyBufferSize": null,
+      "UdpChannelBufferSize": null
     },
     "NetFilter": {
       "IncludeLocalNetwork": false,
-      "PacketCaptureIncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
-      "PacketCaptureExcludeIpRanges": [],
+      "VpnAdapterIncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
+      "VpnAdapterExcludeIpRanges": [],
       "IncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
       "ExcludeIpRanges": []
     }
@@ -61,7 +63,7 @@ Use this to connect the VpnHood server to an enterprise Access Server. Please se
 ## FileAccessManager
 ### ServerTokenUrls
 A list of URLs of the recent encrypted server token points to shared server credentials used by multiple clients. Uploading the encrypted server token to this URI is optional, but required if it is set.
-The default is null and ignored if not set.
+The default is an empty list: no URL.
 
 ### IsValidHostName
 Set to true if the domain is valid, and clients should attempt to retrieve the IP address via DNS.
@@ -72,19 +74,19 @@ The default is null, and the VpnHood Server tries to find it automatically from 
 
 ### PublicEndPoints
 The server's public TCP endpoint is embedded in the client access token, but it's not required if IsValidHostName is true.
-The default is null, and VpnHood uses TcpEndPoints when it is null.
+The default is null: the server finds its public IP addresses by itself, through its outgoing traffic, and uses the ports of TcpEndPoints. List real addresses only, such as `["203.0.113.10:443"]`: 0.0.0.0 or [::] here stops the server from starting.
 
 ### TcpEndPoints
 The TCP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
 
 ### UdpEndPoints
-The UDP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is 0, which means a random port is used.
+The UDP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is none: the server does not listen on UDP. Port 0, as in `["0.0.0.0:0", "[::]:0"]`, picks a free port.
 **Note**: The IP address must be the same as TCP. Clients will only receive the port number and use the same IP for TCP.
 
 ### DnsServers
 The recommended DNS servers for clients. It always adds to your included network range.
 Users can override this value only if the server has not excluded the client's DNS servers from its supported network address range.
-The client app chooses the default DNS servers. In most cases, this is Google's DNS servers.
+List IP addresses without a port, such as `["1.1.1.1", "8.8.8.8"]`. The default is Google's DNS servers.
 
 ### AddListenerIpsToNetwork
 Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select the first available network interface. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
@@ -123,16 +125,16 @@ VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordin
 ### TcpTimeout
 The VpnHood server closes idle TCP sessions after this period. Since detecting dead TCP connections is challenging, VpnHood uses keep-alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
 
-### MaxDatagramChannelCount
+### MaxPacketChannelCount
 It limits the maximum number of TCP packet channels a client can access. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TCP packet channels, suppressing their configuration.
 
 **Note**: This value does not affect the use of UdpChannel. There is only one UdpChannel in UDP mode.
 
-### MaxUdpPortCount
-It limits the maximum concurrent UDP port from a client. Ordinary users typically need to open more than 100 simultaneous UDP ports, unless they use torrent applications. The default is 0, which means unlimited.
+### MaxUdpClientCount
+It limits the maximum concurrent UDP port from a client. Ordinary users typically need to open more than 100 simultaneous UDP ports, unless they use torrent applications. The default is 500.
 
 ### StreamProxyBufferSize
-The stream buffer size for every proxy request. Each TCP proxy uses two stream connections. An ordinary user may request about 500 simultaneous stream proxies in a session. The server consumes a significant amount of memory when many users connect to your server, especially if you increase this value. Therefore, the default value is highly recommended. The default is null.
+The stream buffer size for every proxy request. Each TCP proxy uses two stream connections. An ordinary user may request about 500 simultaneous stream proxies in a session. The server consumes a significant amount of memory when many users connect to your server, especially if you increase this value. Therefore, the default value is highly recommended. The default is null; a size below 2048 bytes makes every TCP proxy request fail.
 
 ### UdpProxyBufferSize
 The UDP buffer size for UpdClient. VpnHood server ignores it if the server supports a TUN adapter. It can consume a lot of memory. The default is null.
@@ -151,10 +153,10 @@ Set null to let the OS decide. Please refer to the following document for additi
 If false, the server's local network (LAN) will be unreachable to clients. If set to true, all local network requests will be routed to the VPN server.
 The default is false.
 
-### PacketCaptureIncludeIpRanges
+### VpnAdapterIncludeIpRanges
 Filter networks in kernel mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x".
-Filtering with PacketCapture is faster, but its item number is limited. Too many items will throw an error on clients' devices. Use IncludeIpRanges instead.
+Filtering in the VPN adapter is faster, but its item number is limited. Too many items will throw an error on clients' devices. Use IncludeIpRanges instead.
 
 ### IncludeIpRanges
 Filter networks in user mode. The format is "x.x.x.x/x" or "x.x.x.x-x.x.x.x"
-Many networks can be set, but it is slower than PacketCaptureIncludeIpRanges.
+Many networks can be set, but it is slower than VpnAdapterIncludeIpRanges.
