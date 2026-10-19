@@ -2,7 +2,7 @@
 
 ## Why Use a Reverse Proxy?
 A network that blocks your server's IP address cannot stop apps that do not connect to it. Behind a reverse proxy such as Cloudflare, apps look up your domain, connect to the proxy, and the proxy passes the connection on to your server. VpnHood! CLIENT carries its traffic over WebSocket, so any reverse proxy that passes WebSocket connections on can carry it. However:
-- Your **domain name** can still be blocked by certain network filters, and apps look it up through the network's DNS, which some networks tamper with.
+- Your **domain name** can still be blocked by certain network filters, and apps look it up through the network's DNS before they connect. If the network blocks or falsifies the answer, apps fall back to the IP addresses in their key, so a key that carries only the domain cannot connect.
 - If the reverse proxy's own IP addresses are blocked, **no clients will be able to connect** through it.
 - The proxy carries **TCP only**, so connections through it cannot use UDP or QUIC.
 - The proxy **decrypts each connection** to pass it on, so it can see your users' traffic as your server does. Use a proxy you trust.

@@ -14,7 +14,9 @@ Requirements:
 - You can use both a self-signed certificate and a valid certificate.
 
 Example domain names:
-- `vpn.example.com`
+- `app.example.com`
+
+Pick a name that does not say VPN: apps send it in clear at the start of every connection, where the network can read it.
 
 ### 2. Replace the default certificate file
 
