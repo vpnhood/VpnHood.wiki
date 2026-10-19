@@ -5,7 +5,7 @@ A network that blocks your server's IP address cannot stop apps that do not conn
 - Your **domain name** can still be blocked by certain network filters, and apps look it up through the network's DNS before they connect. If the network blocks or falsifies the answer, apps fall back to the IP addresses in their key, so a key that carries only the domain cannot connect.
 - If the reverse proxy's own IP addresses are blocked, **no clients will be able to connect** through it.
 - Connections through the proxy use **TCP only**: your server does not offer its UDP and QUIC ports to apps that come through it.
-- The proxy **decrypts the connection** and encrypts it again toward your server, as it does for any website it serves. So it sees what is inside the tunnel, just as your server does: where your users connect, and anything they send unencrypted (their HTTPS stays encrypted). Use a proxy you trust.
+- The reverse proxy **decrypts the connection** and encrypts it again toward your server, as it does for any website it serves. So it sees what is inside the tunnel, just as your server does: where your users connect, and anything they send unencrypted (their HTTPS stays encrypted). Use a reverse proxy you trust.
 
 ![Your users' apps reach a reverse proxy such as Cloudflare through your domain, app.example.com, and the proxy passes the connection on to your server. The direct route to your server's IP address, 203.0.113.10, is blocked.](https://github.com/vpnhood/VpnHood/wiki/images/reverse-proxy.webp)
 
@@ -33,7 +33,15 @@ You need a domain (or a subdomain) whose DNS is at your reverse proxy, and your 
 
 ## 3. Decide Whether the Keys Carry Your Server's IP
 **On a managed server (VpnHood! MANAGER)**
-- To send every app through the proxy, open the server, turn **Automatic Configuration** off, and set the **Mode** of each of its addresses to **Private**, leaving **Listen** at **Yes**. The keys then carry only the domain. MANAGER allows keys without an address only while the certificate reads **CA Signed**.
+
+To send every app through the proxy, open the server and, in its **Access Points**:
+1. Turn **Automatic Configuration** off.
+1. Edit each address, and set its **Mode** to **Private**.
+1. Leave its **Listen** at **Yes**, so the server keeps listening: the proxy still connects to it.
+
+<img src="https://github.com/vpnhood/VpnHood/wiki/images/manager-access-points-proxy.webp" width="600" alt="The Access Points of a server in VpnHood! MANAGER, set for a reverse proxy: Automatic Configuration off (1), and each address with Mode Private (2) and Listen Yes (3)">
+
+The keys then carry only the domain. MANAGER allows keys without an address only while the certificate reads **CA Signed**.
 - If you leave the addresses at **PublicInToken**, they stay in the keys, and apps use them and the proxy alike: the proxy keeps your users connected when an address is blocked.
 - Apps holding an older key get the new one the next time they connect, as **Push token to clients** is on by default.
 - The domain leads to one server, so in a farm of several servers, every app that comes through the proxy reaches the same one.
