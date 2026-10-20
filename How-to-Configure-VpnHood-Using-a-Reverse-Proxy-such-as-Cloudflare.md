@@ -42,8 +42,8 @@ To send every app through the proxy, open the server and, in its **Access Points
 <img src="https://github.com/vpnhood/VpnHood/wiki/images/manager-access-points-proxy.webp" width="600" alt="The Access Points of a server in VpnHood! MANAGER, set for a reverse proxy: Automatic Configuration off (1), and each address with Mode Private (2) and Listen Yes (3)">
 
 The keys then carry only the domain. MANAGER allows keys without an address only while the certificate reads **CA Signed**.
+- Apps holding an older key keep using it, and the server's addresses with it: **Push token to clients** sends apps a new key only while one of the farm's servers has a **PublicInToken** address. Copy the new keys from MANAGER and give them to your users.
 - If you leave the addresses at **PublicInToken**, they stay in the keys, and apps use them and the proxy alike: the proxy keeps your users connected when an address is blocked.
-- Apps holding an older key get the new one the next time they connect, as **Push token to clients** is on by default.
 - The domain leads to one server, so in a farm of several servers, every app that comes through the proxy reaches the same one.
 
 **On a standalone server**
