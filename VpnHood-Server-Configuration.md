@@ -4,7 +4,7 @@ Configure the server by putting **"appsettings.json"** in the VpnHood server's s
 * **Linux** > /opt/VpnHoodServer/storage
 * **Windows** > C:\Program Files\VpnHood\VpnHoodServer\storage
 
-The server reads the first of these files it finds and uses it whole: **storage/appsettings.json**, otherwise the **appsettings.json** installed next to the server. The installed file sets `"AddListenerIpsToNetwork": "*"`; keep it in yours on Linux.
+The server reads the first of these files it finds and uses it whole: **storage/appsettings.json**, otherwise the **appsettings.json** installed next to the server.
 
 The sample below shows each setting with its default value. Copy only the settings you change, and use real values: an address the server cannot read, such as a placeholder, stops it from loading the file.
 
@@ -80,7 +80,7 @@ The default is null: the server finds its public IP addresses by itself, through
 The TCP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the TCP port below 1024 requires root access.
 
 ### UdpEndPoints
-The UDP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is none: the server does not listen on UDP. Port 0, as in `["0.0.0.0:0", "[::]:0"]`, picks a free port.
+The UDP listening ports on your server. The VpnHood server does not require root or admin access, but listening to the UDP port below 1024 requires root access. The default is null: the server listens on the addresses of TcpEndPoints, on a port it picks at its first start and keeps in **storage/access/udp_port**. Port 0, as in `["0.0.0.0:0", "[::]:0"]`, takes that port too. The log names the port at each start. Allow it for UDP in the server's firewall and in your hosting provider's: an app set to UDP gets no traffic through a blocked port. Set `[]` to turn UDP off.
 **Note**: The IP address must be the same as TCP. Clients will only receive the port number and use the same IP for TCP.
 
 ### DnsServers
@@ -89,7 +89,7 @@ Users can override this value only if the server has not excluded the client's D
 List IP addresses without a port, such as `["1.1.1.1", "8.8.8.8"]`. The default is Google's DNS servers.
 
 ### AddListenerIpsToNetwork
-Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select the first available network interface. The Default is null, which means no action will be taken. It can be null or "\*" or "<network_interface_name>".
+Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select the first available network interface. The default is null, which works as "\*". It can be null or "\*" or "<network_interface_name>".
 
 **Note**: Only supported on Linux
 

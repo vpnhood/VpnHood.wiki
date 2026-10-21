@@ -1,7 +1,7 @@
 Running the VpnHood Server is so easy! You don't need administrator access or to configure anything like NAT or routes. However, this installation requires you to be an admin; otherwise, you need to download and extract the binary.
 
 * Only x64 is supported for other Windows. Please compile it as a portable version.
-* Your server must have internet access, and the listening port should be open on the server's firewall
+* Your server must have internet access, and its listening ports should be open on the server's firewall: TCP 443, and the UDP port the server picks at its first start, which its log names
 * You don't need a Windows Server; you can run the VpnHood server on any Windows, such as Windows 11 or Windows Server 2016+
 
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with UI. See [VpnHood! MANAGER](https://github.com/vpnhood/VpnHood/wiki/VpnHood-Manager).

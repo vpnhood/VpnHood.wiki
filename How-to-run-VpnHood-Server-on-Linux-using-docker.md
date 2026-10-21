@@ -11,7 +11,7 @@ sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Server/rele
 
 The script asks whether to install Docker. On Ubuntu, Debian and the distributions built on them, it can install Docker and its compose plugin for you; elsewhere, install them first. It saves the compose file as `VpnHoodServer.docker.yml` in the folder you run it from, then starts the server in the container `VpnHoodServer`, on the host's network, with its storage in `/opt/VpnHoodServer/storage`.
 
-The server listens on TCP port 443. If a firewall runs on the machine, allow that port.
+The server listens on TCP port 443, and on a UDP port it picks at its first start: its log names that port, and `/opt/VpnHoodServer/storage/access/udp_port` holds it. If a firewall runs on the machine or at your hosting provider, allow both.
 
 ### Generate an access key
 If you don't use VpnHood! MANAGER, generate an access key with the following command. It runs in the server's container, so it reads the server's settings:
@@ -66,7 +66,7 @@ Run `gen` and the other commands with `docker exec`, as above, so that they read
 ### Ports and addresses
 If clients reach the container at another IP address or port than the one the server listens on, set the address that access keys give them: [How to change VpnHood ServerIp in access key](How-to-change-VpnHood-ServerIp-in-access-key).
 
-UDP and QUIC are off by default. To use them, the service must pass UDP too, and the server must listen on the same port numbers that the service publishes: the server tells its clients its own port numbers.
+UDP is on by default, on a port the server picks at its first start; QUIC is off. They need the service to pass UDP too, and the server to listen on the same port numbers that the service publishes: the server tells its clients its own port numbers. Set those ports in `UdpEndPoints` and `QuicEndPoints`; where the service passes no UDP, turn UDP off with `"UdpEndPoints": []`.
 
 ## Install by hand
 To create the container yourself:
@@ -83,7 +83,7 @@ This uses the same storage folder as the install command, `/opt/VpnHoodServer/st
 
 To take a newer image, pull it, remove the container with `docker rm -f VpnHoodServer`, and run the same `docker run` again.
 
-👉 **Note:** Where host networking is not available, such as on Docker Desktop, publish the server's port instead: replace `--network host` with `-p 443:443`.
+👉 **Note:** Where host networking is not available, such as on Docker Desktop, publish the server's ports instead: replace `--network host` with `-p 443:443 -p 5000:5000/udp`, and set `"UdpEndPoints": ["0.0.0.0:5000"]` in the server's settings, so that it listens on the UDP port you publish.
 
 ## Remove the server
 ```sh

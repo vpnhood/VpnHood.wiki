@@ -28,4 +28,4 @@ sudo /opt/VpnHoodServer/vhserver stop
 sudo /opt/VpnHoodServer/vhserver start
 ```
 ## Configuration
-VpnHood Server runs on port 443 (HTTPS) by default, with no configuration. For more information, check [VpnHood Server Configuration](VpnHood-Server-Configuration).
+VpnHood Server runs on port 443 (HTTPS) by default, with no configuration. It also listens on a UDP port it picks at its first start: its log names that port, and `/opt/VpnHoodServer/storage/access/udp_port` holds it. If a firewall runs on the machine or at your hosting provider, allow TCP 443 and that UDP port. For more information, check [VpnHood Server Configuration](VpnHood-Server-Configuration).
