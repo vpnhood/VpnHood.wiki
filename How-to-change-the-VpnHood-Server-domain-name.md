@@ -1,3 +1,5 @@
+> **The current version of this page is on the VpnHood website:** [Use a domain name and a trusted certificate](https://www.vpnhood.com/vpnhood-server/docs/domain/), in 13 languages.
+
 The easiest way to use your own domain and certificate is to use [VpnHood! MANAGER](https://github.com/vpnhood/VpnHood/wiki/VpnHood-Manager). It can easily handle certificate and domain configuration and validation.
 
 If you are using the **Built-In File Access Manager** and want to change the domain name manually, follow the steps below.

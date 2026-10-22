@@ -1,3 +1,5 @@
+> **The current version of this page is on the VpnHood website:** [Install VpnHood! SERVER: updates](https://www.vpnhood.com/vpnhood-server/docs/install/#updates), and for Docker, [Run VpnHood! SERVER in Docker: updates](https://www.vpnhood.com/vpnhood-server/docs/docker/#updates), in 13 languages.
+
 VpnHood Auto-Update is crucial to maintaining your server. However, we are very sorry for any inconvenience the auto-updates may cause, and we understand your concern about potential failures resulting from these updates. If you wish to disable automatic updates, run the installation command again, on Linux or Windows, and answer `n` to this question:
 
 ```

@@ -1,3 +1,5 @@
+> **The current version of this page is on the VpnHood website:** [Run VpnHood! SERVER in Docker](https://www.vpnhood.com/vpnhood-server/docs/docker/), in 13 languages.
+
 VpnHood Server runs in Docker as a single container, from the image `vpnhood/vpnhoodserver`. It keeps itself up to date: it checks for a new release when it starts and every 12 hours, and installs it inside the container. Its settings, certificates and tokens are in its storage folder, `/app/storage` in the container.
 
 In Docker, the server serves its clients through its proxy only, without the TUN adapter it uses when installed directly on Linux: a container has no TUN device, and the server's log says so when it starts. For the full server, see [How to run VpnHood Server on Linux](How-to-run-VpnHood-Server-on-Linux).

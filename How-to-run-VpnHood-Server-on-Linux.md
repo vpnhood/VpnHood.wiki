@@ -1,3 +1,5 @@
+> **The current version of this page is on the VpnHood website:** [Install VpnHood! SERVER](https://www.vpnhood.com/vpnhood-server/docs/install/), in 13 languages.
+
 This installation required root access. If you don't have root access, check the following page:
 <br/>
 [How to run VpnHood Server on Linux without ROOT access](How-to-run-VpnHood-Server-on-Linux-without-ROOT-access)

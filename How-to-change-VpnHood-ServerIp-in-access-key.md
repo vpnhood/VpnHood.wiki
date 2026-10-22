@@ -1,3 +1,5 @@
+> **The current version of this page is on the VpnHood website:** [Set your server's IP addresses](https://www.vpnhood.com/vpnhood-server/docs/ip-addresses/), in 13 languages.
+
 ### VpnHood Access Manager
 If you are using VpnHood! MANAGER, set it here: https://github.com/vpnhood/VpnHood/wiki/Could-not-find-any-public-access-point-for-the-ServerFarm
 

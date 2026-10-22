@@ -1,3 +1,5 @@
+> **The current version of this page is on the VpnHood website:** [Put your server behind a reverse proxy](https://www.vpnhood.com/vpnhood-server/docs/reverse-proxy/), in 13 languages.
+
 ⚠️ **Important:** Before setting up VpnHood with a reverse proxy, check the **service policy** of your reverse proxy provider to ensure VPN traffic is allowed. For most reverse proxy plans, using them for a **small user base** (typically around 50 people or fewer) is generally acceptable.
 
 ## Why Use a Reverse Proxy?
