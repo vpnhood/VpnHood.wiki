@@ -19,7 +19,7 @@ chmod +x VpnHoodServer
 ```
 ./VpnHoodServer gen
 ```
-5. Copy the generated access key started with vh:// and use it in the client app
+5. Copy the generated access key, which starts with vh:, and use it in the client app
 
 # Winodws
 1. Download VpnHoodServer and extract it [Windows Server x64](https://github.com/vpnhood/VpnHood/releases/download/v2.9.370/VpnHoodServer-win-x64.zip)
@@ -32,4 +32,4 @@ chmod +x VpnHoodServer
 ```
 ./VpnHoodServer gen
 ```
-5. Copy the generated access key started with vh:// and use it in the client app
+5. Copy the generated access key, which starts with vh:, and use it in the client app
