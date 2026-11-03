@@ -4,7 +4,7 @@ VpnHood Server runs in Docker as a single container, from the image `vpnhood/vpn
 
 In Docker, the server serves its clients through its proxy only, without the TUN adapter it uses when installed directly on Linux: a container has no TUN device, and the server's log says so when it starts. For the full server, see [How to run VpnHood Server on Linux](How-to-run-VpnHood-Server-on-Linux).
 
-**On x64, check the processor first**: since v9.1.864 the server needs an x64 processor with SSE4.2 and POPCNT, as .NET 11 does. Some VPS providers hide them behind a basic virtual processor ("Common KVM processor"), where the server stops as soon as it starts. Check the machine with the command below; on "Not supported", ask your provider to set the CPU type to `host` or `x86-64-v2`. ARM64 is not affected. See [the processor check](https://www.vpnhood.com/vpnhood-server/docs/docker/#cpu).
+**On x64, check the processor first**: since v9.1.864 the server needs an x64 processor with SSE4.2 and POPCNT, as .NET 11 does. Some VPS providers hide them behind a basic virtual processor ("Common KVM processor"), where the server stops as soon as it starts. Check the machine with the command below; on "Not supported", ask your provider to set the CPU type to `host` or `x86-64-v2`. ARM64 is not affected. See [System requirements](https://www.vpnhood.com/vpnhood-server/docs/requirements/#processor).
 ```sh
 grep -qw sse4_2 /proc/cpuinfo && grep -qw popcnt /proc/cpuinfo && echo Supported || echo "Not supported"
 ```

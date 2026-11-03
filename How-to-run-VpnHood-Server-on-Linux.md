@@ -6,7 +6,7 @@ This installation required root access. If you don't have root access, check the
 
 **Note**: You can also use **VpnHood Access Server** to install and manage your server with a UI. See [VpnHood! MANAGER](VpnHood-Manager).
 
-**On x64, check the processor first**: since v9.1.864 the server needs an x64 processor with SSE4.2 and POPCNT, as .NET 11 does. Some VPS providers hide them behind a basic virtual processor ("Common KVM processor"), where the server stops as soon as it starts. Check the machine with the command below; on "Not supported", ask your provider to set the CPU type to `host` or `x86-64-v2`. ARM64 is not affected. See [the processor check](https://www.vpnhood.com/vpnhood-server/docs/install/#cpu).
+**On x64, check the processor first**: since v9.1.864 the server needs an x64 processor with SSE4.2 and POPCNT, as .NET 11 does. Some VPS providers hide them behind a basic virtual processor ("Common KVM processor"), where the server stops as soon as it starts. Check the machine with the command below; on "Not supported", ask your provider to set the CPU type to `host` or `x86-64-v2`. ARM64 is not affected. See [System requirements](https://www.vpnhood.com/vpnhood-server/docs/requirements/#processor).
 ```
 grep -qw sse4_2 /proc/cpuinfo && grep -qw popcnt /proc/cpuinfo && echo Supported || echo "Not supported"
 ```
