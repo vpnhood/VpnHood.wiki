@@ -5,7 +5,7 @@
 
 ➡️ Requirements: Android 7.0 (Nougat) or upper.
 
-➡️ Apple devices: iOS or iPadOS 18.0 or upper (iPhone and iPad).
+➡️ Apple devices: iOS or iPadOS 18.0 or upper (iPhone and iPad), tvOS 17.0 or upper (Apple TV).
 
 ➡️ The GitHub APK does not use Google Play. It is the ARM64 version, which suits most phones; for old phones and many Android TVs, download the [universal version](https://github.com/vpnhood/VpnHood/releases/latest/download/VpnHoodClient-android-web.apk).
 
