@@ -150,7 +150,7 @@ Set null to let the OS decide. Please refer to the following document for additi
 
 ## NetFilter
 ### IncludeLocalNetwork
-If false, the server's local network (LAN) will be unreachable to clients. If set to true, all local network requests will be routed to the VPN server.
+If false, clients cannot reach the server's own addresses or any address that is not public: its loopback, its local network (LAN), its provider's internal network (`100.64.0.0/10`), multicast and the reserved networks. If set to true, all of these requests are routed by the VPN server, so set it only where clients are meant to reach the server's own network.
 The default is false.
 
 ### VpnAdapterIncludeIpRanges
