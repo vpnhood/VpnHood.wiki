@@ -150,16 +150,16 @@ Set null to let the OS decide. Please refer to the following document for additi
 
 
 ## Os
-What the server sets on its machine's operating system. The server applies these on Linux only, and leaves them where the system does not let it change them, such as in a container. Older files may keep TcpCongestionControl, SwapMemorySizeMb and AddListenerIpsToNetwork outside this group, where they still work.
+What the server sets on its machine's operating system. The server applies these on Linux only, and leaves them where the system does not let it change them, such as in a container. A server that runs without admin rights changes none of them. Taking a setting off puts back the system's own value the server had changed, and so does a restart of the machine, as the server changes only the running system. Older files may keep TcpCongestionControl, SwapMemorySizeMb and AddListenerIpsToNetwork outside this group, where they still work.
 
 ### TcpCongestionControl
-The TCP congestion control the server sets on the system. Set "\*" to leave the system's. The default is "bbr".
+The TCP congestion control the server sets on the system. Set "\*" to put back the system's own. The default is "bbr".
 
 ### ConnectionTrackingMax
-The most connections the system tracks at once. The server's NAT needs this tracking, and a full list makes the system drop new connections, the users' and the server's own. The server never lowers the system's own value. Set 0 to leave the system's. The default is 1048576.
+The most connections the system tracks at once. The server's NAT needs this tracking, and a full list makes the system drop new connections, the users' and the server's own. The server never lowers the system's own value. Set 0 to put back the system's own. The default is 1048576.
 
 ### ConnectionTrackingTcpIdleTimeout
-How long the system keeps tracking a TCP connection that sends nothing. Many of a VPN's connections end without a close, for example when a phone changes networks, and Linux's own 5 days fill the list. Set "00:00:00" to leave the system's. The default is 1 hour.
+How long the system keeps tracking a TCP connection that sends nothing. Many of a VPN's connections end without a close, for example when a phone changes networks, and Linux's own 5 days fill the list. Set "00:00:00" to put back the system's own. The default is 1 hour.
 
 ### SwapMemorySizeMb
 The swap the server wants in all, in megabytes. The server's own swap file makes up what the system's other swap lacks. The default is null: the server removes its own swap file.
