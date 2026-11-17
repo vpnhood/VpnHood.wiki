@@ -21,7 +21,6 @@ The sample below shows each setting with its default value. Copy only the settin
     "TcpEndPoints": [ "0.0.0.0:443", "[::]:443" ],
     "UdpEndPoints": null,
     "DnsServers": null,
-    "AddListenerIpsToNetwork": null,
     "SslCertificatesPassword": null,
     "ReplyAccessKey": true,
     "LogAnonymizer": true,
@@ -50,6 +49,13 @@ The sample below shows each setting with its default value. Copy only the settin
       "VpnAdapterExcludeIpRanges": [],
       "IncludeIpRanges": ["0.0.0.0/0", "[::]/0"],
       "ExcludeIpRanges": []
+    },
+    "Os": {
+      "TcpCongestionControl": "bbr",
+      "ConnectionTrackingMax": 1048576,
+      "ConnectionTrackingTcpIdleTimeout": "01:00:00",
+      "SwapMemorySizeMb": null,
+      "AddListenerIpsToNetwork": null
     }
   }
 }
@@ -87,11 +93,6 @@ The UDP listening ports on your server. The VpnHood server does not require root
 The recommended DNS servers for clients. It always adds to your included network range.
 Users can override this value only if the server has not excluded the client's DNS servers from its supported network address range.
 List IP addresses without a port, such as `["1.1.1.1", "8.8.8.8"]`. The default is Google's DNS servers.
-
-### AddListenerIpsToNetwork
-Specifies the network interface name for auto-configuration. The listener IPs will be added to the given network interface if set. The value should be the network interface name. If the value is "\*", the system will automatically select the first available network interface. The default is null, which works as "\*". It can be null or "\*" or "<network_interface_name>".
-
-**Note**: Only supported on Linux
 
 ### SslCertificatesPassword
 Set the password of "default.pfx" if any.
@@ -147,6 +148,24 @@ Set null to let the OS decide. Please refer to the following document for additi
 [TcpClient.SendBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.sendbuffersize)
 [TcpClient.ReceiveBufferSize](https://learn.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient.receivebuffersize)
 
+
+## Os
+What the server sets on its machine's operating system. The server applies these on Linux only, and leaves them where the system does not let it change them, such as in a container. Older files may keep TcpCongestionControl, SwapMemorySizeMb and AddListenerIpsToNetwork outside this group, where they still work.
+
+### TcpCongestionControl
+The TCP congestion control the server sets on the system. Set "\*" to leave the system's. The default is "bbr".
+
+### ConnectionTrackingMax
+The most connections the system tracks at once. The server's NAT needs this tracking, and a full list makes the system drop new connections, the users' and the server's own. The server never lowers the system's own value. Set 0 to leave the system's. The default is 1048576.
+
+### ConnectionTrackingTcpIdleTimeout
+How long the system keeps tracking a TCP connection that sends nothing. Many of a VPN's connections end without a close, for example when a phone changes networks, and Linux's own 5 days fill the list. Set "00:00:00" to leave the system's. The default is 1 hour.
+
+### SwapMemorySizeMb
+The swap the server wants in all, in megabytes. The server's own swap file makes up what the system's other swap lacks. The default is null: the server removes its own swap file.
+
+### AddListenerIpsToNetwork
+The network interface the server adds its listening IP addresses to, where the system does not have them yet, such as an extra IP from your hosting provider. Set the interface's name, or "\*" for the first interface. The default is null, which works as "\*".
 
 ## NetFilter
 ### IncludeLocalNetwork
