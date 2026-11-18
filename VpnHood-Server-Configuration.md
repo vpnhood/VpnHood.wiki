@@ -150,7 +150,7 @@ Set null to let the OS decide. Please refer to the following document for additi
 
 
 ## Os
-What the server sets on its machine's operating system. The server applies these on Linux only, and leaves them where the system does not let it change them, such as in a container. A server that runs without admin rights changes none of them. Taking a setting off puts back the system's own value the server had changed, and so does a restart of the machine, as the server changes only the running system. Older files may keep TcpCongestionControl, SwapMemorySizeMb and AddListenerIpsToNetwork outside this group, where they still work.
+What the server sets on its machine's operating system. The server applies these on Linux only, and leaves them where the system does not let it change them, such as in a container. A server that runs without admin rights changes none of them. Leaving a setting out gives its default. Setting 0, or "\*" for TcpCongestionControl, puts back the system's own value the server had changed, and so does a restart of the machine, as the server changes only the running system. Older files may keep TcpCongestionControl, SwapMemorySizeMb and AddListenerIpsToNetwork outside this group, where they still work.
 
 ### TcpCongestionControl
 The TCP congestion control the server sets on the system. Set "\*" to put back the system's own. The default is "bbr".
