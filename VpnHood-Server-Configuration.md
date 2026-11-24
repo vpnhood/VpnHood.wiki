@@ -33,7 +33,7 @@ The sample below shows each setting with its default value. Copy only the settin
     "Session": {
       "Timeout": "00:30:00",
       "UdpTimeout": "00:01:00",
-      "TcpTimeout": "00:15:00",
+      "TcpIdleTimeout": "01:00:00",
       "IcmpTimeout": "00:00:30",
       "MaxPacketChannelCount": 8,
       "MaxUdpClientCount": 500,
@@ -123,8 +123,10 @@ The VpnHood server will close idle sessions after this period.
 ### UdpTimeout
 VpnHood server's internal NAT closes outbound UDP ports. It is the same as ordinary NAT.
 
-### TcpTimeout
-The VpnHood server closes idle TCP sessions after this period. Since detecting dead TCP connections is challenging, VpnHood uses keep-alive for TCP connections and closes the idle TCP connection only if the socket poll returns an error after this period.
+### TcpIdleTimeout
+The VpnHood server closes a TCP connection it forwards once nothing has passed either way for this period, such as one whose destination never answers, or whose phone changed networks without closing it. The server checks about every 30 seconds. The default is 1 hour, the same as the server's own default for TCP connections through its VPN adapter on Linux (ConnectionTrackingTcpIdleTimeout); a shorter one can cut a phone's push-notification connection, which may stay quiet for nearly half an hour.
+
+It replaces TcpTimeout, which did nothing: a server ignores TcpTimeout, so to keep a time you set there, set it here.
 
 ### MaxPacketChannelCount
 It limits the maximum number of TCP packet channels a client can access. VpnHood server closes old TCP channels if a VpnHood client requests more. Clients read this value from the server and do not request more TCP packet channels, suppressing their configuration.
