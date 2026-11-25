@@ -1,3 +1,3 @@
-This page has been moved to:
+# VpnHood Access Server
 
-https://github.com/vpnhood/VpnHood/wiki/VpnHood-Manager
+This page has moved to the VpnHood website: **[VpnHood! MANAGER](https://www.vpnhood.com/vpnhood-manager/)**
